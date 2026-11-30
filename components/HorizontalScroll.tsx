@@ -7,6 +7,7 @@ import { ScrollTrigger } from 'gsap/ScrollTrigger';
 import Territorio from '@/components/Territorio';
 import { Link } from '@/i18n/routing';
 import styles from './HorizontalScroll.module.css';
+import { useTranslations } from 'next-intl';
 
 gsap.registerPlugin(ScrollTrigger);
 
@@ -45,6 +46,8 @@ export default function HorizontalScroll({
   p3Heading = '',
   p3Body = '',
 }: HorizontalScrollProps) {
+  const t = useTranslations();
+
   const wrapperRef  = useRef<HTMLDivElement>(null);
   const trackRef    = useRef<HTMLDivElement>(null);
   const progressRef = useRef<HTMLDivElement>(null);
@@ -162,7 +165,7 @@ export default function HorizontalScroll({
           <div className={styles.imgHalf}>
             <Image
               src="/images/magazzino-tre-quarti.jpg"
-              alt="Centro di lavorazione Badiula, vista aerea"
+              alt={t('a11y.processingCentre')}
               fill
               className={styles.greenImg}
               style={{ objectFit: 'cover' }}

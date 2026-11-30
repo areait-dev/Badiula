@@ -127,6 +127,22 @@
         "type": "textarea",
         "show_in_graphql": 0,
         "rows": 2
+      },
+      {
+        "key": "field_badiula_colt_grid_titolo_en",
+        "label": "Titolo griglia produzioni (EN)",
+        "name": "grid_titolo_en",
+        "type": "text",
+        "show_in_graphql": 0,
+        "required": 0
+      },
+      {
+        "key": "field_badiula_colt_calendario_titolo_en",
+        "label": "Titolo calendario raccolta (EN)",
+        "name": "calendario_titolo_en",
+        "type": "text",
+        "show_in_graphql": 0,
+        "required": 0
       }
     ],
     "location": [
@@ -134,7 +150,7 @@
         {
           "param": "page",
           "operator": "==",
-          "value": "coltivazioni"
+          "value": "254"
         }
       ]
     ],

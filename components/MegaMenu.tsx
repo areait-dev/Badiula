@@ -10,13 +10,14 @@ interface MegaMenuProps {
   onBack:  () => void;
 }
 
-const NAV_ITEMS = [
-  { label: 'SCOPRI LA LINEA',     href: '/luce-di-terra'                      },
-  { label: 'OLIO EXTRA DI OLIVA', href: '/luce-di-terra/olio-evo'   },
-  { label: 'MARMELLATA DI AGRUMI',href: '/luce-di-terra/marmellata-agrumi'    },
-] as const;
-
 export default function MegaMenu({ onClose, onBack }: MegaMenuProps) {
+  const tx = useTranslations();
+  const NAV_ITEMS = [
+    { label: tx('megaMenu.discover'),     href: '/luce-di-terra'                      },
+    { label: tx('megaMenu.oil'), href: '/luce-di-terra/olio-evo'   },
+    { label: tx('megaMenu.marmalade'),href: '/luce-di-terra/marmellata-agrumi'    },
+  ] as const;
+
   const t = useTranslations('nav');
 
   return (
@@ -24,7 +25,7 @@ export default function MegaMenu({ onClose, onBack }: MegaMenuProps) {
 
       {/* ── Colonna sinistra ── */}
       <nav className={styles.left} aria-label="Luce di Terra">
-        <button className={styles.backBtn} onClick={onBack} aria-label="Torna al menu principale">
+        <button className={styles.backBtn} onClick={onBack} aria-label={tx('a11y.backToMain')}>
           <BackArrow />
           <span>{t('back')}</span>
         </button>
@@ -41,11 +42,11 @@ export default function MegaMenu({ onClose, onBack }: MegaMenuProps) {
       </nav>
 
       {/* ── Colonna destra ── */}
-      <aside className={styles.right} aria-label="Promozione Luce di Terra">
+      <aside className={styles.right} aria-label={tx('megaMenu.promoLabel')}>
         <div className={styles.imgArea}>
           <Image
             src="/images/luce-di-terra-promo.png"
-            alt="Luce di Terra – olio e agrumi siciliani"
+            alt={tx('a11y.promoAlt')}
             fill
             sizes="(max-width: 900px) 100vw, 48vw"
             style={{ objectFit: 'cover', objectPosition: 'center top' }}

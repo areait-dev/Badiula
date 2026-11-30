@@ -1,3 +1,4 @@
+import { getTranslations } from 'next-intl/server';
 import { getGlobalOptions } from '@/lib/wordpress';
 
 const SITE_URL =
@@ -6,8 +7,11 @@ const SITE_URL =
 // Stessi fallback usati da components/Footer.tsx quando i campi ACF su WP
 // non sono ancora compilati, per restare coerenti con quanto mostrato nel
 // footer del sito.
-export default async function StructuredData() {
-  const opts = await getGlobalOptions();
+export default async function StructuredData({ locale }: { locale: string }) {
+  const [opts, t] = await Promise.all([
+    getGlobalOptions(),
+    getTranslations({ locale, namespace: 'meta.default' }),
+  ]);
 
   const indirizzo =
     opts.indirizzo || 'C.da Badiula San Leonardo\n96013 Carlentini (SR)';
@@ -26,8 +30,7 @@ export default async function StructuredData() {
     '@type': 'LocalBusiness',
     name: 'Badiula',
     alternateName: 'Azienda Agricola Badiula',
-    description:
-      'Azienda agricola biologica Badiula: quattro generazioni dedicate alla coltivazione di agrumi siciliani tra Carlentini e Siracusa.',
+    description: t('description'),
     url: SITE_URL,
     logo: `${SITE_URL}/images/logo-badiula.png`,
     image: `${SITE_URL}/images/logo-badiula.png`,

@@ -2,8 +2,11 @@
 
 import { useEffect, useState } from 'react';
 import styles from './ScrollToTop.module.css';
+import { useTranslations } from 'next-intl';
 
 export default function ScrollToTop() {
+  const t = useTranslations();
+
   const [visible, setVisible] = useState(false);
 
   useEffect(() => {
@@ -22,7 +25,7 @@ export default function ScrollToTop() {
     <button
       className={styles.btn}
       onClick={() => window.scrollTo({ top: 0, behavior: 'smooth' })}
-      aria-label="Torna in cima"
+      aria-label={t('a11y.backToTop')}
     >
       ↑
     </button>

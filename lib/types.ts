@@ -188,7 +188,9 @@ export interface PaginaColtivazioni {
   introP2It: string;
   introP2En: string;
   gridTitoloIt: string;
+  gridTitoloEn: string;
   calendarioTitoloIt: string;
+  calendarioTitoloEn: string;
   bannerHeadingIt: string;
   bannerHeadingEn: string;
   bannerSubIt: string;
@@ -204,13 +206,16 @@ export interface PaginaLuceDiTerra {
   introP1It: string;
   introP2It: string;
   lineeTitoloIt: string;
+  lineeTitoloEn: string;
   olioTitoloIt: string;
   olioDescIt: string;
   olioPrezzo: string;
+  olioPrezzoEn: string;
   olioImmagine: string | null;
   marmellaTitoloIt: string;
   marmellaDescIt: string;
   marmellaPrezzo: string;
+  marmellaPrezzoEn: string;
   marmellaImmagine: string | null;
   filieraTitoloIt: string;
   filieraBodyIt: string;

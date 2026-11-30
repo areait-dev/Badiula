@@ -189,6 +189,158 @@
         "show_in_graphql": 0,
         "media_upload": 0,
         "toolbar": "basic"
+      },
+      {
+        "key": "field_badiula_cert_tab_en",
+        "label": "English",
+        "name": "tab_en",
+        "type": "tab",
+        "placement": "top"
+      },
+      {
+        "key": "field_badiula_cert_hero_titolo_en",
+        "label": "Titolo hero (EN)",
+        "name": "hero_titolo_en",
+        "type": "text",
+        "show_in_graphql": 0,
+        "required": 0
+      },
+      {
+        "key": "field_badiula_cert_hero_sottotitolo_en",
+        "label": "Sottotitolo hero (EN)",
+        "name": "hero_sottotitolo_en",
+        "type": "text",
+        "show_in_graphql": 0,
+        "required": 0
+      },
+      {
+        "key": "field_badiula_cert_hero_testo_en",
+        "label": "Testo introduttivo (EN)",
+        "name": "hero_testo_en",
+        "type": "textarea",
+        "show_in_graphql": 0,
+        "rows": 4,
+        "required": 0
+      },
+      {
+        "key": "field_badiula_cert_biologiche_titolo_en",
+        "label": "Titolo sezione (EN)",
+        "name": "biologiche_titolo_en",
+        "type": "text",
+        "show_in_graphql": 0,
+        "required": 0
+      },
+      {
+        "key": "field_badiula_cert_bio_card1_titolo_en",
+        "label": "Card 1 - Titolo (EN)",
+        "name": "biologiche_card1_titolo_en",
+        "type": "text",
+        "show_in_graphql": 0,
+        "required": 0
+      },
+      {
+        "key": "field_badiula_cert_bio_card1_testo_en",
+        "label": "Card 1 - Testo (EN)",
+        "name": "biologiche_card1_testo_en",
+        "type": "textarea",
+        "show_in_graphql": 0,
+        "rows": 3,
+        "required": 0
+      },
+      {
+        "key": "field_badiula_cert_bio_card2_titolo_en",
+        "label": "Card 2 - Titolo (EN)",
+        "name": "biologiche_card2_titolo_en",
+        "type": "text",
+        "show_in_graphql": 0,
+        "required": 0
+      },
+      {
+        "key": "field_badiula_cert_bio_card2_testo_en",
+        "label": "Card 2 - Testo (EN)",
+        "name": "biologiche_card2_testo_en",
+        "type": "textarea",
+        "show_in_graphql": 0,
+        "rows": 3,
+        "required": 0
+      },
+      {
+        "key": "field_badiula_cert_qualita_titolo_en",
+        "label": "Titolo sezione (EN)",
+        "name": "qualita_sicurezza_titolo_en",
+        "type": "text",
+        "show_in_graphql": 0,
+        "required": 0
+      },
+      {
+        "key": "field_badiula_cert_qualita_testo_en",
+        "label": "Testo sezione (GlobalG.A.P. / ISO 22000) (EN)",
+        "name": "qualita_sicurezza_testo_en",
+        "type": "wysiwyg",
+        "show_in_graphql": 0,
+        "media_upload": 0,
+        "toolbar": "basic",
+        "required": 0
+      },
+      {
+        "key": "field_badiula_cert_tutela_titolo_en",
+        "label": "Titolo sezione (EN)",
+        "name": "tutela_origine_titolo_en",
+        "type": "text",
+        "show_in_graphql": 0,
+        "required": 0
+      },
+      {
+        "key": "field_badiula_cert_tutela_card1_titolo_en",
+        "label": "Card 1 - Titolo (EN)",
+        "name": "tutela_origine_card1_titolo_en",
+        "type": "text",
+        "show_in_graphql": 0,
+        "required": 0
+      },
+      {
+        "key": "field_badiula_cert_tutela_card1_testo_en",
+        "label": "Card 1 - Testo (EN)",
+        "name": "tutela_origine_card1_testo_en",
+        "type": "textarea",
+        "show_in_graphql": 0,
+        "rows": 3,
+        "required": 0
+      },
+      {
+        "key": "field_badiula_cert_tutela_card2_titolo_en",
+        "label": "Card 2 - Titolo (EN)",
+        "name": "tutela_origine_card2_titolo_en",
+        "type": "text",
+        "show_in_graphql": 0,
+        "required": 0
+      },
+      {
+        "key": "field_badiula_cert_tutela_card2_testo_en",
+        "label": "Card 2 - Testo (EN)",
+        "name": "tutela_origine_card2_testo_en",
+        "type": "textarea",
+        "show_in_graphql": 0,
+        "rows": 3,
+        "required": 0
+      },
+      {
+        "key": "field_badiula_cert_riconoscimenti_titolo_en",
+        "label": "Titolo sezione (EN)",
+        "name": "riconoscimenti_titolo_en",
+        "type": "text",
+        "show_in_graphql": 0,
+        "required": 0
+      },
+      {
+        "key": "field_badiula_cert_riconoscimenti_testo_en",
+        "label": "Testo sezione (Azienda Didattica) (EN)",
+        "name": "riconoscimenti_testo_en",
+        "type": "wysiwyg",
+        "show_in_graphql": 0,
+        "media_upload": 0,
+        "toolbar": "basic",
+        "required": 0
       }
     ],
     "location": [
@@ -196,7 +348,7 @@
         {
           "param": "page",
           "operator": "==",
-          "value": "certificazioni"
+          "value": "279"
         }
       ]
     ],

@@ -7,6 +7,8 @@ import styles from './Footer.module.css';
 type Status = 'idle' | 'sending' | 'sent' | 'invalid' | 'limit' | 'error';
 
 export default function FooterForm({ formTitle }: { formTitle: string }) {
+  const tx = useTranslations();
+
   const t = useTranslations('footer');
   const [status, setStatus] = useState<Status>('idle');
 
@@ -35,7 +37,7 @@ export default function FooterForm({ formTitle }: { formTitle: string }) {
 
   return (
     <div className={styles.right}>
-      <h3 className={styles.formTitle}>{formTitle || 'Inviaci un messaggio'}</h3>
+      <h3 className={styles.formTitle}>{formTitle || tx('footer.formTitle')}</h3>
       <form className={styles.form} onSubmit={handleSubmit}>
         <input name="name"  type="text"  placeholder={t('name')}  maxLength={100} required />
         <input name="email" type="email" placeholder={t('email')} maxLength={200} required />

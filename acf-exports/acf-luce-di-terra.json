@@ -213,6 +213,30 @@
         "show_in_graphql": 0,
         "toolbar": "basic",
         "media_upload": 0
+      },
+      {
+        "key": "field_badiula_ldt_linee_titolo_en",
+        "label": "Titolo sezione 'Le due linee' (EN)",
+        "name": "linee_titolo_en",
+        "type": "text",
+        "show_in_graphql": 0,
+        "required": 0
+      },
+      {
+        "key": "field_badiula_ldt_olio_prezzo_en",
+        "label": "Card Olio EVO - Prezzo (es. Da €12,00) (EN)",
+        "name": "olio_prezzo_en",
+        "type": "text",
+        "show_in_graphql": 0,
+        "required": 0
+      },
+      {
+        "key": "field_badiula_ldt_marmellata_prezzo_en",
+        "label": "Card Marmellate - Prezzo (EN)",
+        "name": "marmellata_prezzo_en",
+        "type": "text",
+        "show_in_graphql": 0,
+        "required": 0
       }
     ],
     "location": [
@@ -220,7 +244,7 @@
         {
           "param": "page",
           "operator": "==",
-          "value": "luce-di-terra"
+          "value": "257"
         }
       ]
     ],

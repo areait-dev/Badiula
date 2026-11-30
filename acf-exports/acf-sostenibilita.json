@@ -99,6 +99,74 @@
         "show_in_graphql": 0,
         "media_upload": 0,
         "toolbar": "basic"
+      },
+      {
+        "key": "field_badiula_sost_tab_en",
+        "label": "English",
+        "name": "tab_en",
+        "type": "tab",
+        "placement": "top"
+      },
+      {
+        "key": "field_badiula_sost_hero_titolo_en",
+        "label": "Titolo hero (EN)",
+        "name": "hero_titolo_en",
+        "type": "text",
+        "show_in_graphql": 0,
+        "required": 0
+      },
+      {
+        "key": "field_badiula_sost_hero_sottotitolo_en",
+        "label": "Sottotitolo hero (EN)",
+        "name": "hero_sottotitolo_en",
+        "type": "text",
+        "show_in_graphql": 0,
+        "required": 0
+      },
+      {
+        "key": "field_badiula_sost_hero_testo_en",
+        "label": "Testo introduttivo (uno o piu paragrafi, uno per riga) (EN)",
+        "name": "hero_testo_en",
+        "type": "textarea",
+        "show_in_graphql": 0,
+        "rows": 5,
+        "required": 0
+      },
+      {
+        "key": "field_badiula_sost_s1_titolo_en",
+        "label": "Titolo sezione (EN)",
+        "name": "sezione_1_titolo_en",
+        "type": "text",
+        "show_in_graphql": 0,
+        "required": 0
+      },
+      {
+        "key": "field_badiula_sost_s1_testo_en",
+        "label": "Testo (EN)",
+        "name": "sezione_1_testo_en",
+        "type": "wysiwyg",
+        "show_in_graphql": 0,
+        "media_upload": 0,
+        "toolbar": "basic",
+        "required": 0
+      },
+      {
+        "key": "field_badiula_sost_s2_titolo_en",
+        "label": "Titolo sezione (EN)",
+        "name": "sezione_2_titolo_en",
+        "type": "text",
+        "show_in_graphql": 0,
+        "required": 0
+      },
+      {
+        "key": "field_badiula_sost_s2_testo_en",
+        "label": "Testo (EN)",
+        "name": "sezione_2_testo_en",
+        "type": "wysiwyg",
+        "show_in_graphql": 0,
+        "media_upload": 0,
+        "toolbar": "basic",
+        "required": 0
       }
     ],
     "location": [
@@ -106,7 +174,7 @@
         {
           "param": "page",
           "operator": "==",
-          "value": "sostenibilita"
+          "value": "119"
         }
       ]
     ],

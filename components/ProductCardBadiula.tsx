@@ -4,6 +4,7 @@ import Image from 'next/image';
 import { Link } from '@/i18n/routing';
 import { splitTitle } from '@/lib/splitTitle';
 import styles from './ProductCardBadiula.module.css';
+import { useTranslations } from 'next-intl';
 
 export interface ProductCardBadiulaProps {
   themeColor: 'bordeaux' | 'green';
@@ -23,6 +24,8 @@ export default function ProductCardBadiula({
   image,
   href,
 }: ProductCardBadiulaProps) {
+  const t = useTranslations();
+
   return (
     <article className={`${styles.card} ${styles[themeColor]}`}>
 
@@ -58,7 +61,7 @@ export default function ProductCardBadiula({
 
       {/* CTA - identico a Productions */}
       <Link href={href} className={styles.cta}>
-        <span>Scopri di più</span>
+        <span>{t('common.discoverMore')}</span>
         <span className={styles.ctaArrow} aria-hidden="true">►</span>
       </Link>
 

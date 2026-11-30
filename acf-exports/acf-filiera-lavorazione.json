@@ -165,6 +165,116 @@
         "show_in_graphql": 0,
         "media_upload": 0,
         "toolbar": "basic"
+      },
+      {
+        "key": "field_badiula_fil_tab_en",
+        "label": "English",
+        "name": "tab_en",
+        "type": "tab",
+        "placement": "top"
+      },
+      {
+        "key": "field_badiula_fil_hero_titolo_1_en",
+        "label": "Titolo hero - riga 1 (EN)",
+        "name": "hero_titolo_1_en",
+        "type": "text",
+        "show_in_graphql": 0,
+        "required": 0
+      },
+      {
+        "key": "field_badiula_fil_hero_titolo_2_en",
+        "label": "Titolo hero - riga 2 (EN)",
+        "name": "hero_titolo_2_en",
+        "type": "text",
+        "show_in_graphql": 0,
+        "required": 0
+      },
+      {
+        "key": "field_badiula_fil_hero_sottotitolo_en",
+        "label": "Sottotitolo hero (EN)",
+        "name": "hero_sottotitolo_en",
+        "type": "text",
+        "show_in_graphql": 0,
+        "required": 0
+      },
+      {
+        "key": "field_badiula_fil_hero_testo_en",
+        "label": "Testo introduttivo (EN)",
+        "name": "hero_testo_en",
+        "type": "textarea",
+        "show_in_graphql": 0,
+        "rows": 4,
+        "required": 0
+      },
+      {
+        "key": "field_badiula_fil_s1_titolo_en",
+        "label": "Titolo sezione (EN)",
+        "name": "sezione_1_titolo_en",
+        "type": "text",
+        "show_in_graphql": 0,
+        "required": 0
+      },
+      {
+        "key": "field_badiula_fil_s1_testo_en",
+        "label": "Testo (include lista Selezione/Calibratura/Confezionamento/Stoccaggio) (EN)",
+        "name": "sezione_1_testo_en",
+        "type": "wysiwyg",
+        "show_in_graphql": 0,
+        "media_upload": 0,
+        "toolbar": "full",
+        "required": 0
+      },
+      {
+        "key": "field_badiula_fil_central_title_1_en",
+        "label": "Titolo centrale - riga 1 (EN)",
+        "name": "central_title_1_en",
+        "type": "text",
+        "show_in_graphql": 0,
+        "required": 0
+      },
+      {
+        "key": "field_badiula_fil_central_title_2_en",
+        "label": "Titolo centrale - riga 2 (EN)",
+        "name": "central_title_2_en",
+        "type": "text",
+        "show_in_graphql": 0,
+        "required": 0
+      },
+      {
+        "key": "field_badiula_fil_s2_titolo_en",
+        "label": "Titolo sezione (EN)",
+        "name": "sezione_2_titolo_en",
+        "type": "text",
+        "show_in_graphql": 0,
+        "required": 0
+      },
+      {
+        "key": "field_badiula_fil_s2_testo_en",
+        "label": "Testo (EN)",
+        "name": "sezione_2_testo_en",
+        "type": "wysiwyg",
+        "show_in_graphql": 0,
+        "media_upload": 0,
+        "toolbar": "basic",
+        "required": 0
+      },
+      {
+        "key": "field_badiula_fil_s3_titolo_en",
+        "label": "Titolo sezione (EN)",
+        "name": "sezione_3_titolo_en",
+        "type": "text",
+        "show_in_graphql": 0,
+        "required": 0
+      },
+      {
+        "key": "field_badiula_fil_s3_testo_en",
+        "label": "Testo (EN)",
+        "name": "sezione_3_testo_en",
+        "type": "wysiwyg",
+        "show_in_graphql": 0,
+        "media_upload": 0,
+        "toolbar": "basic",
+        "required": 0
       }
     ],
     "location": [
@@ -172,7 +282,7 @@
         {
           "param": "page",
           "operator": "==",
-          "value": "filiera-e-lavorazione"
+          "value": "286"
         }
       ]
     ],

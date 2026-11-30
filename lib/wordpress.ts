@@ -117,6 +117,21 @@ async function getPageAcfBySlug(slug: string): Promise<Record<string, unknown>> 
   }
 }
 
+/**
+ * Per le pagine con campi `nome` (italiano) e `nome_en`: restituisce i testi della
+ * lingua richiesta sotto il nome base. Le immagini sono comuni alle due lingue.
+ * Un campo vuoto resta vuoto: il componente usa il testo di messages/.
+ */
+function campiPerLingua(acf: Record<string, unknown>, locale: string): Record<string, unknown> {
+  if (locale === 'it') return acf;
+  return Object.fromEntries(
+    Object.entries(acf).map(([key, value]) => [
+      key,
+      key.includes('immagine') ? value : acf[`${key}_${locale}`],
+    ]),
+  );
+}
+
 // ─── Helper: valori di fallback ───────────────────────────────────────────────
 
 const str = (v: unknown): string => (typeof v === 'string' ? v : '');
@@ -431,7 +446,7 @@ export async function getPaginaAzienda(): Promise<PaginaAzienda> {
 const PAGINA_COLTIVAZIONI_FALLBACK: PaginaColtivazioni = {
   titoloIt: '', titoloEn: '', sottotitoloIt: '', sottotitoloEn: '',
   introP1It: '', introP1En: '', introP2It: '', introP2En: '',
-  gridTitoloIt: '', calendarioTitoloIt: '',
+  gridTitoloIt: '', gridTitoloEn: '', calendarioTitoloIt: '', calendarioTitoloEn: '',
   bannerHeadingIt: '', bannerHeadingEn: '', bannerSubIt: '', bannerSubEn: '',
 };
 
@@ -448,7 +463,9 @@ export async function getPaginaColtivazioni(): Promise<PaginaColtivazioni> {
       introP2It: str(r.intro_p2_it),
       introP2En: str(r.intro_p2_en),
       gridTitoloIt: str(r.grid_titolo_it),
+      gridTitoloEn: str(r.grid_titolo_en),
       calendarioTitoloIt: str(r.calendario_titolo_it),
+      calendarioTitoloEn: str(r.calendario_titolo_en),
       bannerHeadingIt: str(r.banner_heading_it),
       bannerHeadingEn: str(r.banner_heading_en),
       bannerSubIt: str(r.banner_sub_it),
@@ -468,6 +485,7 @@ const PAGINA_LUCE_FALLBACK: PaginaLuceDiTerra = {
   marmellaTitoloIt: '', marmellaDescIt: '', marmellaPrezzo: '', marmellaImmagine: null,
   filieraTitoloIt: '', filieraBodyIt: '',
   titoloEn: '', sottotitoloEn: '', introP1En: '', introP2En: '',
+  lineeTitoloEn: '', olioPrezzoEn: '', marmellaPrezzoEn: '',
   olioTitoloEn: '', olioDescEn: '', marmellaTitoloEn: '', marmellaDescEn: '',
   filieraTitoloEn: '', filieraBodyEn: '',
 };
@@ -481,13 +499,16 @@ export async function getPaginaLuceDiTerra(): Promise<PaginaLuceDiTerra> {
       introP1It: str(r.intro_p1_it),
       introP2It: str(r.intro_p2_it),
       lineeTitoloIt: str(r.linee_titolo_it),
+      lineeTitoloEn: str(r.linee_titolo_en),
       olioTitoloIt: str(r.olio_titolo_it),
       olioDescIt: str(r.olio_desc_it),
       olioPrezzo: str(r.olio_prezzo),
+      olioPrezzoEn: str(r.olio_prezzo_en),
       olioImmagine: url(r.olio_immagine),
       marmellaTitoloIt: str(r.marmellata_titolo_it),
       marmellaDescIt: str(r.marmellata_desc_it),
       marmellaPrezzo: str(r.marmellata_prezzo),
+      marmellaPrezzoEn: str(r.marmellata_prezzo_en),
       marmellaImmagine: url(r.marmellata_immagine),
       filieraTitoloIt: str(r.filiera_titolo_it),
       filieraBodyIt: str(r.filiera_body_it),
@@ -613,9 +634,9 @@ const PAGINA_CERTIFICAZIONI_FALLBACK: PaginaCertificazioni = {
   riconoscimentiTitolo: '', riconoscimentiImmagine: null, riconoscimentiTesto: '',
 };
 
-export async function getPaginaCertificazioni(): Promise<PaginaCertificazioni> {
+export async function getPaginaCertificazioni(locale: string): Promise<PaginaCertificazioni> {
   try {
-    const r = await getPageAcfBySlug('certificazioni');
+    const r = campiPerLingua(await getPageAcfBySlug('certificazioni'), locale);
     return {
       heroTitolo: str(r.hero_titolo),
       heroSottotitolo: str(r.hero_sottotitolo),
@@ -650,9 +671,9 @@ const PAGINA_SOSTENIBILITA_FALLBACK: PaginaSostenibilita = {
   sezione2Titolo: '', sezione2Immagine: null, sezione2Testo: '',
 };
 
-export async function getPaginaSostenibilita(): Promise<PaginaSostenibilita> {
+export async function getPaginaSostenibilita(locale: string): Promise<PaginaSostenibilita> {
   try {
-    const r = await getPageAcfBySlug('sostenibilita');
+    const r = campiPerLingua(await getPageAcfBySlug('sostenibilita'), locale);
     return {
       heroTitolo: str(r.hero_titolo),
       heroSottotitolo: str(r.hero_sottotitolo),
@@ -679,9 +700,9 @@ const PAGINA_INNOVAZIONE_FALLBACK: PaginaInnovazione = {
   sezione3Titolo: '', sezione3Immagine: null, sezione3Testo: '',
 };
 
-export async function getPaginaInnovazione(): Promise<PaginaInnovazione> {
+export async function getPaginaInnovazione(locale: string): Promise<PaginaInnovazione> {
   try {
-    const r = await getPageAcfBySlug('innovazione');
+    const r = campiPerLingua(await getPageAcfBySlug('innovazione'), locale);
     return {
       heroTitolo: str(r.hero_titolo),
       heroSottotitolo: str(r.hero_sottotitolo),
@@ -712,9 +733,9 @@ const PAGINA_FILIERA_LAVORAZIONE_FALLBACK: PaginaFilieraLavorazione = {
   sezione3Titolo: '', sezione3Immagine: null, sezione3Testo: '',
 };
 
-export async function getPaginaFilieraLavorazione(): Promise<PaginaFilieraLavorazione> {
+export async function getPaginaFilieraLavorazione(locale: string): Promise<PaginaFilieraLavorazione> {
   try {
-    const r = await getPageAcfBySlug('filiera-e-lavorazione');
+    const r = campiPerLingua(await getPageAcfBySlug('filiera-e-lavorazione'), locale);
     return {
       heroTitolo1: str(r.hero_titolo_1),
       heroTitolo2: str(r.hero_titolo_2),

@@ -16,6 +16,8 @@ export default function ShopBanner({
   subtitle = '',
   image = null,
 }: ShopBannerProps) {
+  const tx = useTranslations();
+
   const t = useTranslations('shop');
 
   return (
@@ -24,7 +26,7 @@ export default function ShopBanner({
         {image ? (
           <Image
             src={image}
-            alt="Luce di Terra – olio e agrumi siciliani"
+            alt={tx('a11y.promoAlt')}
             fill
             style={{ objectFit: 'cover' }}
             className={styles.promoImg}
@@ -33,7 +35,7 @@ export default function ShopBanner({
           // eslint-disable-next-line @next/next/no-img-element
           <img
             src="/images/luce-di-terra-promo.png"
-            alt="Luce di Terra – olio e agrumi siciliani"
+            alt={tx('a11y.promoAlt')}
             className={styles.promoImg}
           />
         )}

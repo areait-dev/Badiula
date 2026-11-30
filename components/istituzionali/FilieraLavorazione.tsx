@@ -7,73 +7,63 @@ import SectionZigzag from './shared/SectionZigzag';
 import CentralTitle from './shared/CentralTitle';
 import styles from './shared/CentralTitle.module.css';
 import type { PaginaFilieraLavorazione } from '@/lib/types';
-
-const FAQS: FaqItem[] = [
-  {
-    q: "Cosa significa 'filiera tracciata blockchain'?",
-    a: "Significa che ogni passaggio della produzione - dalla raccolta del lotto in campo al confezionamento - viene registrato in modo immutabile su una blockchain. Il cliente finale o il buyer possono verificare in qualsiasi momento l'origine e il percorso del prodotto.",
-  },
-  {
-    q: 'Badiula confeziona gli agrumi internamente?',
-    a: 'Sì, tutte le operazioni di selezione, calibratura, confezionamento e stoccaggio avvengono nel nostro centro di lavorazione di Carlentini, a pochi minuti dagli agrumeti.',
-  },
-  {
-    q: 'Sono disponibili formati packaging personalizzati per buyer?',
-    a: "Sì, possiamo gestire packaging personalizzato e private label per partner commerciali. Per dettagli contatta l'area B2B.",
-  },
-  {
-    q: "Si può acquistare l'olio online?",
-    a: 'Sì, il nostro olio è acquistabile online in formati misti, con spedizione in Italia e Unione Europea durante la stagione di raccolta.',
-  },
-];
-
-const FALLBACK_SEZIONE_1_TESTO =
-  '<p>Il nuovo centro di lavorazione Badiula, di circa 2000 metri quadrati, è situato all\'interno della nostra azienda agricola di Carlentini, a poche centinaia di metri dagli agrumeti. La vicinanza tra campo e magazzino permette una lavorazione immediata, preservando freschezza e caratteristiche organolettiche degli agrumi.</p>' +
-  '<p>Il centro è dedicato a quattro attività principali:</p>' +
-  '<ul>' +
-  '<li><strong>Selezione:</strong> controllo qualità manuale e ottico dei frutti raccolti</li>' +
-  '<li><strong>Calibratura:</strong> classificazione per dimensione e formato commerciale</li>' +
-  '<li><strong>Confezionamento:</strong> imballaggio in formati standard o personalizzati su richiesta del cliente</li>' +
-  '<li><strong>Stoccaggio:</strong> conservazione in condizioni controllate, nel rispetto delle normative vigenti</li>' +
-  '</ul>';
-
-const FALLBACK_SEZIONE_2_TESTO =
-  '<p>La nostra filiera è certificata tramite tecnologia blockchain: ogni fase del processo produttivo è documentata in modo immutabile e verificabile, dalla raccolta del singolo lotto in campo fino al pack finale.</p>' +
-  '<p>Per il buyer e il consumatore finale significa avere prove digitali dell\'origine del prodotto, della varietà coltivata, della data di raccolta e del percorso di lavorazione. La blockchain di filiera è uno standard che si sta affermando nell\'agroalimentare di qualità come strumento di garanzia per export, retail specializzato e canali premium.</p>';
-
-const FALLBACK_SEZIONE_3_TESTO =
-  '<p>Il centro di lavorazione è progettato per accogliere e gestire volumi significativi di prodotto, assicurando efficienza operativa, continuità nella fornitura e controllo diretto su ogni passaggio della filiera.</p>' +
-  '<p>Questo è particolarmente rilevante per i nostri partner B2B (retail specializzato, GDO, horeca, importatori), che possono contare su un calendario di disponibilità annua coerente con le finestre stagionali delle varietà coltivate.</p>';
+import { useTranslations } from 'next-intl';
 
 interface FilieraLavorazioneProps {
   data: PaginaFilieraLavorazione;
 }
 
 export default function FilieraLavorazione({ data: d }: FilieraLavorazioneProps) {
+  const t = useTranslations();
+  const FAQS: FaqItem[] = [
+    {
+      q: t('supplyChain.faq.q1'),
+      a: t('supplyChain.faq.a1'),
+    },
+    {
+      q: t('supplyChain.faq.q2'),
+      a: t('supplyChain.faq.a2'),
+    },
+    {
+      q: t('supplyChain.faq.q3'),
+      a: t('supplyChain.faq.a3'),
+    },
+    {
+      q: t('supplyChain.faq.q4'),
+      a: t('supplyChain.faq.a4'),
+    },
+  ];
+  const FALLBACK_SEZIONE_1_TESTO =
+    (t.raw('supplyChain.section1Html') as string);
+  const FALLBACK_SEZIONE_2_TESTO =
+    (t.raw('supplyChain.section2Html') as string);
+  const FALLBACK_SEZIONE_3_TESTO =
+    (t.raw('supplyChain.section3Html') as string);
+
   return (
     <main>
       <ProdottoIntro
         rows={[
-          { text: d.heroTitolo1 || 'FILIERA E' },
-          { text: d.heroTitolo2 || 'LAVORAZIONE', indent: '1.5em' },
+          { text: d.heroTitolo1 || t('supplyChain.title1') },
+          { text: d.heroTitolo2 || t('supplyChain.title2'), indent: '1.5em' },
         ]}
         align="left"
         tightLineHeight
-        subtitle={d.heroSottotitolo || 'Una filiera corta, gestita internamente, certificata blockchain'}
+        subtitle={d.heroSottotitolo || t('supplyChain.subtitle')}
         subtitleNoWrap
         body={[
           d.heroTesto ||
-            'Gestiamo internamente ogni fase del processo produttivo Badiula, dalla raccolta in campo alla spedizione al cliente finale. Questa scelta ci permette di garantire la piena tracciabilità del prodotto lungo tutto il percorso, certificata attraverso tecnologia blockchain, e di mantenere standard qualitativi controllati in ogni passaggio.',
+            t('supplyChain.intro'),
         ]}
       />
 
       <Reveal>
         <SectionZigzag
-          title={d.sezione1Titolo || 'Il centro di lavorazione di Carlentini'}
+          title={d.sezione1Titolo || t('supplyChain.section1Title')}
           reverse
           tallImage
           image={{ src: d.sezione1Immagine || '/images/magazzino-tre-quarti.jpg' }}
-          imageAlt="Centro di lavorazione Badiula a Carlentini"
+          imageAlt={t('supplyChain.section1Alt')}
         >
           <div dangerouslySetInnerHTML={{ __html: d.sezione1Testo || FALLBACK_SEZIONE_1_TESTO }} />
         </SectionZigzag>
@@ -81,15 +71,15 @@ export default function FilieraLavorazione({ data: d }: FilieraLavorazioneProps)
 
       <Reveal>
         <CentralTitle pullUp={170} displayFont>
-          <span className={styles.centralTitleRow}>{d.centralTitle1 || "Dall'albero al"}</span>
-          <span className={styles.centralTitleRow}>{d.centralTitle2 || 'confezionamento'}</span>
+          <span className={styles.centralTitleRow}>{d.centralTitle1 || t('supplyChain.central1')}</span>
+          <span className={styles.centralTitleRow}>{d.centralTitle2 || t('supplyChain.central2')}</span>
         </CentralTitle>
 
         <SectionZigzag
-          title={d.sezione2Titolo || 'Tracciabilità blockchain'}
+          title={d.sezione2Titolo || t('supplyChain.section2Title')}
           pullUp={160}
           image={{ src: d.sezione2Immagine || '/images/DSC_7769.jpg' }}
-          imageAlt="Raccolta manuale degli agrumi Badiula, tracciata dal campo al confezionamento"
+          imageAlt={t('supplyChain.section2Alt')}
         >
           <div dangerouslySetInnerHTML={{ __html: d.sezione2Testo || FALLBACK_SEZIONE_2_TESTO }} />
         </SectionZigzag>
@@ -97,12 +87,12 @@ export default function FilieraLavorazione({ data: d }: FilieraLavorazioneProps)
 
       <Reveal>
         <SectionZigzag
-          title={d.sezione3Titolo || 'Continuità di fornitura e capacità operativa'}
+          title={d.sezione3Titolo || t('supplyChain.section3Title')}
           italicTitle
           reverse
           pullUp={160}
           image={{ src: d.sezione3Immagine || '/images/magazzino-frontale.jpg', position: 'center' }}
-          imageAlt="Centro di lavorazione Badiula visto di fronte"
+          imageAlt={t('supplyChain.section3Alt')}
         >
           <div dangerouslySetInnerHTML={{ __html: d.sezione3Testo || FALLBACK_SEZIONE_3_TESTO }} />
         </SectionZigzag>

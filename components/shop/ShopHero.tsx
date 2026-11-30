@@ -1,4 +1,5 @@
 import styles from './ShopHero.module.css';
+import { useTranslations } from 'next-intl';
 
 interface ShopHeroProps {
   total?: number;
@@ -7,19 +8,18 @@ interface ShopHeroProps {
 }
 
 export default function ShopHero({ total, heroTitolo, heroSottotitolo }: ShopHeroProps) {
+  const t = useTranslations();
+
   return (
     <section className={styles.hero}>
       <div className={styles.grid}>
         {/* Left column */}
         <div className={styles.col}>
           <h1 className={styles.h1}>
-            {heroTitolo || 'IL GUSTO AUTENTICO\nDELLA SICILIA'}
+            {heroTitolo || t('shopHero.title')}
           </h1>
-          <h3 className={styles.h3}>{heroSottotitolo || 'Direttamente dal produttore'}</h3>
-          <p className={styles.body}>
-            Lo shop online Badiula nasce dalla volontà di creare un rapporto diretto tra
-            azienda agricola e consumatore finale.
-          </p>
+          <h3 className={styles.h3}>{heroSottotitolo || t('shopHero.subtitle')}</h3>
+          <p className={styles.body}>{t('shopHero.intro')}</p>
         </div>
 
         {/* Vertical divider */}
@@ -28,10 +28,7 @@ export default function ShopHero({ total, heroTitolo, heroSottotitolo }: ShopHer
         {/* Right column */}
         <div className={styles.col}>
           <h2 className={styles.h2}>LUCE DI TERRA</h2>
-          <p className={styles.body}>
-            La collezione firmata Badiula dedicata all&rsquo;olio extra vergine di oliva e alle
-            produzioni che custodiscono l&rsquo;essenza più autentica della nostra terra.
-          </p>
+          <p className={styles.body}>{t('shopHero.luceText')}</p>
         </div>
       </div>
 
@@ -39,8 +36,7 @@ export default function ShopHero({ total, heroTitolo, heroSottotitolo }: ShopHer
       {total !== undefined && (
         <div className={styles.footer}>
           <p className={`body-2 ${styles.count}`}>
-            {String(total).padStart(2, '0')} prodotti disponibili
-          </p>
+            {String(total).padStart(2, '0')}{' '}{t('shopHero.available')}</p>
         </div>
       )}
     </section>

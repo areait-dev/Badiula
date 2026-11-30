@@ -18,6 +18,8 @@ export default function LuceDiTerra({
   body = '',
   image = null,
 }: LuceDiTerraProps) {
+  const tx = useTranslations();
+
   const t = useTranslations('luce');
 
   return (
@@ -25,7 +27,7 @@ export default function LuceDiTerra({
       <div className={styles.imgSide}>
         <Image
           src={image ?? '/images/luce-di-terra.jpg'}
-          alt="Luce di Terra - olio EVO e marmellate Badiula"
+          alt={tx('a11y.luceAlt')}
           fill
           style={{ objectFit: 'cover' }}
           sizes="50vw"

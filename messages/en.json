@@ -11,11 +11,11 @@
     "innovazione": "INNOVATION 4.0",
     "certificazioni": "CERTIFICATIONS",
     "aranciRosse": "SICILIAN BLOOD ORANGES PGI",
-    "aranceBionde": "BLONDE ORANGES",
+    "aranceBionde": "BLOND ORANGES",
     "limone": "FEMMINELLO SIRACUSANO LEMON",
     "bergamotto": "ORGANIC SICILIAN BERGAMOT",
     "pompelmo": "ORGANIC GRAPEFRUIT",
-    "tutteLeColtivazioni": "ALL CULTIVATIONS",
+    "tutteLeColtivazioni": "ALL OUR GROVES",
     "back": "Back",
     "promo": "Sicilian citrus straight from the grower",
     "promoSub": "Fresh shipping across Italy, from our field to your table.",
@@ -37,13 +37,13 @@
     "p2": {
       "eyebrow": "The land",
       "heading": "BETWEEN SEA AND LAND",
-      "body": "Between the breeze of the Ionian Sea and the fertility of volcanic soils, our groves find a perfect balance.",
-      "body2": "A unique microclimate that gives citrus fragrance, sweetness and character, in harmony with the natural cycles of the land."
+      "body": "Our groves grow in a unique area, where the Mediterranean climate, fertile soils and the influence of Mount Etna create ideal conditions for high-quality citrus.",
+      "body2": "On more than 120 hectares we grow blood oranges, blond oranges, lemons, bergamot and grapefruit, following each fruit’s natural season to preserve its freshness, aroma and flavour."
     },
     "p3": {
       "eyebrow": "The process",
       "heading": "SUPPLY & PROCESSING",
-      "body": "Every fruit is tracked on the blockchain to guarantee transparency and authenticity across the whole supply chain. Our processing centre is powered by a photovoltaic plant, for sustainable production from field to table."
+      "body": "We manage every stage of the supply chain in-house, certified on blockchain. A 2,000 sq m zero-emission processing centre, powered by a 200 kW solar plant and a 400 kW storage system. Two farm ponds and drip irrigation for responsible water management."
     },
     "cta": "Learn more"
   },
@@ -55,14 +55,14 @@
   "productions": {
     "eyebrow": "Our fruits",
     "title": "OUR PRODUCTIONS",
-    "subtitle": "Sicilian blood oranges IGP, blonde oranges, Femminello Siracusano lemons, bergamot and organic grapefruit: each variety follows its own harvest season to preserve freshness, aroma and organoleptic qualities.",
+    "subtitle": "Organic PGI Sicilian blood oranges, blond oranges, Femminello Siracusano lemons, bergamot and grapefruit: each variety follows its own harvest season to preserve freshness, aroma and flavour.",
     "more": "Learn more"
   },
   "luce": {
     "title": "LUCE DI TERRA",
-    "subtitle": "The Badiula signature line dedicated to oil and the flavours of the land",
-    "body": "Luce di Terra gathers our artisanal transformations: citrus-infused oils, jams and preserves born from the fruits of our groves. Authentic flavours that hold the light of the Sicilian sun.",
-    "cta": "Learn more ▶"
+    "subtitle": "The Badiula signature for olive oil and the flavours of the land",
+    "body": "Alongside our citrus comes Luce di Terra, the collection devoted to organic extra virgin olive oil and Sicilian citrus marmalades. A simple philosophy: honouring the ingredients through slow gestures and careful preparation.",
+    "cta": "Learn more"
   },
   "shop": {
     "title": "Sicilian citrus straight from the grower",
@@ -101,7 +101,7 @@
     "also": "Discover also"
   },
   "footer": {
-    "quote": "We don’t simply produce citrus, we cultivate a different way of living the land",
+    "quote": "We don’t just grow\ncitrus,\nwe cultivate a different\nway of living the land",
     "company": "Badiula Farm",
     "address": "Contrada Badiula, Carlentini (SR), Sicily",
     "name": "Name",
@@ -118,7 +118,13 @@
     "newsletterPrivacy": "I accept that my data will be processed according to the <link>Privacy Policy</link>",
     "newsletterSubmit": "Subscribe",
     "newsletterSuccess": "Thank you for subscribing.",
-    "errorLimit": "Too many attempts. Please try again later."
+    "errorLimit": "Too many attempts. Please try again later.",
+    "formTitle": "Send us a message",
+    "vat": "VAT no.:",
+    "facebook": "Follow us on Facebook",
+    "linkedin": "Follow us on LinkedIn",
+    "instagram": "Follow us on Instagram",
+    "whatsapp": "Message us on WhatsApp"
   },
   "newsletterUnsubscribe": {
     "title": "Newsletter",
@@ -143,8 +149,37 @@
   "calendar": {
     "product": "Product",
     "inHarvest": "In harvest",
-    "rest": "Resting",
-    "months": ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"]
+    "rest": "Off season",
+    "months": [
+      "Jan",
+      "Feb",
+      "Mar",
+      "Apr",
+      "May",
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep",
+      "Oct",
+      "Nov",
+      "Dec"
+    ],
+    "short": {
+      "jan": "JAN",
+      "feb": "FEB",
+      "mar": "MAR",
+      "apr": "APR",
+      "may": "MAY",
+      "jun": "JUN",
+      "jul": "JUL",
+      "aug": "AUG",
+      "sep": "SEP",
+      "oct": "OCT",
+      "nov": "NOV",
+      "dec": "DEC"
+    },
+    "title": "HARVEST CALENDAR",
+    "legend": "Calendar key"
   },
   "notFound": {
     "title": "Page not found",
@@ -156,5 +191,763 @@
     "body": "An unexpected error occurred. Try again, or head back home.",
     "retry": "Try again",
     "cta": "Back to home"
+  },
+  "bloodOranges": {
+    "faq": {
+      "q1": "What is the difference between Tarocco and Moro?",
+      "a1": "The two varieties differ in depth of colour and aroma. Tarocco has variably pigmented flesh (mottled red and pink) and a balanced flavour. Moro has deep red flesh and a more intense, slightly tart flavour. Both are seedless or nearly so.",
+      "q2": "When do Sicilian blood oranges ripen?",
+      "a2": "They ripen naturally from December to April: Moro comes first (December to March) and Tarocco closes the season (January to April). The red pigment develops thanks to the day-to-night temperature swings typical of eastern Sicily.",
+      "q3": "Are Badiula blood oranges organic?",
+      "a3": "Yes. All our blood oranges are certified organic under Regulation (EU) 2018/848, as well as PGI. They also meet Bio Suisse and GlobalG.A.P. standards.",
+      "q4": "Can I buy blood oranges online?",
+      "a4": "Yes. Our blood oranges are available in the shop in seasonal and mixed boxes, shipped across Italy and the European Union during the harvest season."
+    },
+    "title1": "SICILIAN",
+    "title2": "BLOOD",
+    "title3": "ORANGES PGI",
+    "subtitle": "Tarocco and Moro, Sicily’s two signature varieties",
+    "intro1": "Our Sicilian blood oranges are PGI certified (Protected Geographical Indication) and organically grown in the heartland of Sicilian blood oranges, between Carlentini and Lentini in the province of Syracuse. Their distinctive red colour comes from a high concentration of anthocyanins, built up by the sharp day-to-night temperature swings of the area.",
+    "intro2": "We grow the two main varieties protected by the Consortium: Tarocco, balanced in flavour with partly pigmented flesh, and Moro, the most intense in colour and aroma.",
+    "tarocco": {
+      "slogan": "The blood orange at its finest",
+      "text1": "Tarocco is one of the most widespread and best-loved Sicilian blood oranges: its red flesh ranges from deep red to mottled pink, depending on the season’s temperature swings.",
+      "text2": "It is seedless or nearly so, easy to peel and nicely balanced between sweetness and acidity.",
+      "alt": "Tarocco oranges with red flesh"
+    },
+    "moro": {
+      "alt": "Moro oranges with deep red flesh",
+      "slogan": "The most deeply coloured blood orange",
+      "text1": "Moro is the most intensely coloured variety: deep red flesh, thanks to a high concentration of anthocyanins, and oval fruit with red blushes on the peel too.",
+      "text2": "Its flavour is rich and slightly tart, especially prized for eating fresh and for juicing."
+    },
+    "igp": {
+      "title": "What “Arancia Rossa di Sicilia PGI” means",
+      "text1": "The Protected Geographical Indication covers blood oranges grown in a defined area of eastern Sicily spanning the provinces of Catania, Syracuse and Enna. Only Tarocco, Moro and Sanguinello grown in this area may carry the PGI mark, under the supervision of the Arancia Rossa di Sicilia PGI Protection Consortium, of which Badiula is a member.",
+      "text2": "PGI guarantees origin, permitted varieties and quality standards: authenticity you can trace back to the individual grove."
+    }
+  },
+  "banner": {
+    "imageAlt": "Badiula Sicilian citrus",
+    "heading": "Sicilian citrus\nstraight from the grower",
+    "sub": "Seasonal boxes of organic citrus, Luce di Terra extra virgin olive oil\nand citrus marmalades. Shipping across Italy and the European Union",
+    "subHome": "Seasonal boxes of organic citrus, Luce di Terra extra virgin olive oil,\ncitrus marmalades. Shipping across Italy and the European Union",
+    "subShared": "Seasonal boxes of organic citrus, Luce di Terra extra virgin olive oil\nand citrus marmalades. Shipping across Italy and the European Union."
+  },
+  "blondOranges": {
+    "faq": {
+      "q1": "What is the difference between blood and blond oranges?",
+      "a1": "Blond oranges have light orange flesh and a sweeter, milder flavour, while blood oranges develop anthocyanin pigments ranging from pink to deep red and taste more tart. Blond oranges are favoured for eating fresh and juicing, blood oranges for their distinctive aroma.",
+      "q2": "When are Sicilian blond oranges in season?",
+      "a2": "The season runs from November to June, thanks to two complementary varieties: Newhall (early, Nov–Jan) and Lane Late (late, Mar–Jun).",
+      "q3": "Are Newhall and Lane Late oranges good for juicing?",
+      "a3": "Yes, both are excellent for juicing, and Lane Late is especially juicy. Their crisp flesh also makes them ideal to eat fresh, segment by segment.",
+      "q4": "Can I buy blond oranges online?",
+      "a4": "Yes. Our blond oranges are available in the shop in seasonal and mixed boxes, shipped across Italy and the European Union during the harvest season."
+    },
+    "title1": "BLOND",
+    "title2": "ORANGES",
+    "subtitle": "Newhall and Lane Late<br></br><br></br>two navel selections for a long season",
+    "intro1": "Our blond oranges are organically grown in the same prime area as our blood oranges, using two navel varieties chosen to cover the whole season: Newhall opens it in November and Lane Late closes it in late spring.",
+    "intro2": "Both are seedless with crisp flesh, ideal for eating fresh or juicing.",
+    "newhall": {
+      "slogan": "The early navel",
+      "text1": "Newhall is an early navel selection and the first blond orange of the Sicilian season. Sweet, crisp, seedless flesh and a thin, fragrant, bright orange peel.",
+      "text2": "Easy to peel, thanks to the trait that defines navels (a small “belly button” at the base of the fruit).",
+      "alt": "Newhall oranges, Sicilian navels"
+    },
+    "laneLate": {
+      "alt": "Lane Late oranges, late-season navels",
+      "slogan": "The late navel",
+      "text1": "A late navel selection, Lane Late closes the blond orange season with juicy, sweet, seedless fruit. Slow ripening keeps fresh oranges available until June.",
+      "text2": "Valued in international markets for its long shelf life and uniform appearance."
+    },
+    "navel": {
+      "title": "What “navel orange” means",
+      "text1": "Navel oranges are a group of varieties with a small secondary fruit at the base that looks like a belly button, hence the name. They are prized for being easy to peel, seedless and crisp.",
+      "text2": "Newhall and Lane Late are both navel selections: the first early, the second late."
+    }
+  },
+  "lemon": {
+    "title1": "FEMMINELLO",
+    "title2": "SIRACUSANO",
+    "title3": "LEMON",
+    "subtitle": "Eastern Sicily’s historic variety, from the heartland of Sicilian lemons",
+    "intro1": "Femminello Siracusano is the lemon that best represents the Syracuse area: a historic selection known for its intensely aromatic peel and generous juice. The flesh is pale, rich and fragrant; the bright yellow zest is especially prized for its essential oils and used in pastry, mixology and natural cosmetics.",
+    "intro2": "We grow Femminello Siracusano organically between Carlentini and Lentini, in the heartland of Sicilian lemons. Its repeat flowering allows several harvests a year, ensuring steady supply and freshness every month, from Primofiore to Bianchetto and Verdelli.",
+    "traitsLead": "Femminello Siracusano stands out for:",
+    "traits": {
+      "peel": "<b>Bright yellow peel</b> rich in prized essential oils",
+      "flesh": "<b>Pale, abundant flesh</b> with a high juice yield",
+      "flavour": "<b>Intense flavour</b> and a complex aroma",
+      "flowering": "<b>Repeat flowering</b>, with several harvests a year",
+      "uses": "<b>Versatility</b>: fresh eating, juicing, zest for pastry, essential oils"
+    },
+    "harvests": {
+      "title": "Three harvests,<br></br>one long season",
+      "lead": "The Femminello’s repeat flowering yields three distinct harvests each year:",
+      "primofiore": "<b>Primofiore</b> <i>(October – January)</i>: the first harvest, with smaller, fragrant fruit",
+      "bianchetto": "<b>Bianchetto</b> <i>(January – March)</i>: the main harvest, with ripe, juicy fruit",
+      "verdelli": "<b>Verdelli</b> <i>(May – June)</i>: the late harvest, with still-greenish peel, much loved in the kitchen"
+    },
+    "usesLead": "Femminello lemons are ideal for:",
+    "uses": {
+      "juice": "<b>Juicing</b>: a high yield of clear, aromatic juice",
+      "pastry": "<b>Pastry and desserts</b>: grated zest for cakes, biscuits and granita",
+      "mixology": "<b>Mixology</b>: cocktails and long drinks that call for complex aromas",
+      "cooking": "<b>Mediterranean cooking</b>: dressing fish and salads, marinades",
+      "preserves": "<b>Preserves</b>: lemon marmalade, limoncello, salted lemons"
+    }
+  },
+  "common": {
+    "features": "Features",
+    "uses": "Suggested uses",
+    "formats": "Available sizes",
+    "discoverMore": "Learn more",
+    "loading": "Loading"
+  },
+  "catalog": {
+    "limone-femminello": {
+      "name": "Femminello Siracusano Lemon",
+      "description": "The historic variety of the Syracuse area, rich in essential oils, with fruit through much of the year."
+    },
+    "arance-rosse-igp": {
+      "name": "Sicilian Blood Oranges PGI",
+      "description": "Tarocco and Moro, PGI certified, grown in the heartland of Sicilian blood oranges. Harvested December to April."
+    },
+    "arance-bionde": {
+      "name": "Blond Oranges",
+      "description": "Newhall (early navel) and Lane Late (late navel), for a steady supply from November to June."
+    },
+    "bergamotto": {
+      "name": "Organic Sicilian Bergamot",
+      "description": "Organically grown, one of the Mediterranean’s most aromatic citrus fruits, harvested November to February."
+    },
+    "pompelmo": {
+      "name": "Organic Grapefruit",
+      "description": "Organic Sicilian grapefruit, harvested January to April, prized fresh and in fine restaurants."
+    }
+  },
+  "bergamot": {
+    "faq": {
+      "q1": "Is bergamot grown in Sicily?",
+      "a1": "Yes. Although Calabria is the historic production area (home of the “Bergamotto di Reggio Calabria” PDO), eastern Sicily offers a climate and soils well suited to this fruit. Badiula grows it organically between Carlentini and Lentini.",
+      "q2": "What is fresh bergamot used for?",
+      "a2": "Fresh bergamot is sought after in fine dining, pastry and mixology for its unique aroma. Both the zest (for flavouring and essential oils) and the juice (to add acidity and fragrance) are used.",
+      "q3": "Can you eat bergamot as a fresh fruit?",
+      "a3": "The flesh is too sour and bitter to eat as a table fruit. It is used in cooking and pastry, and its juice for flavouring. Marmalade and candied peel are the most popular ways to enjoy it.",
+      "q4": "Can I buy bergamot online?",
+      "a4": "Yes. Our bergamots are available in the shop in seasonal and mixed boxes, shipped across Italy and the European Union during the harvest season."
+    },
+    "title1": "SICILIAN",
+    "title2": "ORGANIC",
+    "title3": "BERGAMOT",
+    "subtitle": "The Mediterranean’s most aromatic citrus, grown in Sicily",
+    "intro1": "Bergamot is one of the world’s most sought-after citrus fruits for the complex aroma of its peel, rich in precious essential oils used in perfumery, fine dining, mixology and natural cosmetics. Historically linked to Calabria’s Ionian coast, it also thrives in Sicily, thanks to the Mediterranean climate and the soils of the province of Syracuse.",
+    "intro2": "We grow organic bergamot between Carlentini and Lentini, championing a niche fruit for chefs, mixologists, cosmetics labs and anyone looking for something rare and of high quality.",
+    "traitsLead": "Badiula bergamot offers:",
+    "traits": {
+      "shape": "<b>A round</b> or slightly pear-like shape",
+      "peel": "<b>Deep yellow peel</b> with greenish hues, packed with essential oils",
+      "flesh": "<b>Tart flesh</b> with an unmistakable scent",
+      "aroma": "<b>A complex aroma</b> with floral, citrus and bitter notes",
+      "organic": "<b>Certified organic farming</b>, with no post-harvest treatments"
+    },
+    "imageAlt": "Organic Sicilian bergamot",
+    "usesLead": "Fresh bergamot is prized for:",
+    "uses": {
+      "dining": "<b>Fine dining</b>: flavouring raw fish, carpaccio and desserts",
+      "pastry": "<b>Pastry</b>: cakes, creams, ice cream and bergamot ganache",
+      "mixology": "<b>Mixology</b>: premium cocktails, aromatic twists and infusions",
+      "marmalade": "<b>Artisan marmalades</b>: our Luce di Terra bergamot marmalade is one example",
+      "oil": "<b>Flavouring extra virgin olive oil</b>: for gourmet dressings",
+      "drinks": "<b>Hot drinks</b>: flavoured tea and herbal infusions"
+    },
+    "niche": {
+      "title": "Sicilian bergamot: a niche crop",
+      "text1": "Bergamot has long been associated with Calabria, where it holds PDO status (Protected Designation of Origin). Sicilian production is less well known but just as good in quality, and organically grown it remains a niche sought after by food professionals and gourmet retailers.",
+      "text2": "Badiula chose to make bergamot an integral part of its organic citrus range, adding to the varietal diversity of the Syracuse area."
+    }
+  },
+  "grapefruit": {
+    "faq": {
+      "q1": "When are Sicilian grapefruit in season?",
+      "a1": "Our harvest runs from January to April.",
+      "q2": "Is Badiula grapefruit pink or yellow?",
+      "a2": "Our grapefruit is pink. We grow the Star Ruby variety, known for its pigmented flesh, an intense pink verging on red. The fruit is juicy, with a characteristic balance of freshness, acidity and the natural bitter note typical of grapefruit.",
+      "q3": "Can you eat grapefruit peel?",
+      "a3": "We farm organically with no post-harvest treatments, so the peel can be used for flavouring, candying and cooking, as with all our citrus.",
+      "q4": "Can I buy grapefruit online?",
+      "a4": "Yes. Our grapefruit are available in the shop in seasonal and mixed boxes, shipped across Italy and the European Union during the harvest season."
+    },
+    "title1": "PINK GRAPEFRUIT",
+    "subtitle": "Freshness and Mediterranean character, from the province of Syracuse",
+    "intro1": "Our organic Star Ruby pink grapefruit grows in an area especially suited to it: the climate of eastern Sicily and the fertile soils between Carlentini and Lentini produce good-sized fruit with juicy, deep pink flesh and a balance of sweet and bitter notes.",
+    "intro2": "Grapefruit is in growing demand with specialist retailers and the hospitality trade, valued for its versatility (eating fresh, juicing, mixology, international cuisine) and its nutritional qualities.",
+    "traitsLead": "Our organic Star Ruby pink grapefruit offers:",
+    "traits": {
+      "shape": "<b>A regular round shape</b>, medium to large sizes",
+      "peel": "<b>Yellow-pink peel</b>, thin for the variety",
+      "flesh": "<b>Deep pink flesh verging on red</b>, typical of Star Ruby",
+      "flavour": "<b>Balanced flavour</b> between sweet and bitter"
+    },
+    "imageAlt": "Organic Sicilian grapefruit",
+    "usesLead": "Our organic Star Ruby pink grapefruit is prized for:",
+    "uses": {
+      "fresh": "<b>Eating fresh</b>: in segments or halved, a breakfast classic",
+      "juice": "<b>Juicing</b>: fresh grapefruit juice, also blended with orange",
+      "mixology": "<b>Mixology</b>: cocktails such as the Greyhound, Paloma and Sea Breeze",
+      "cooking": "<b>International cuisine</b>: fish salads, marinades, ceviche",
+      "pastry": "<b>Pastry</b>: citrus desserts, jellies, sorbets"
+    }
+  },
+  "oliveOil": {
+    "faq": {
+      "q1": "Where do the olives for Luce di Terra oil come from?",
+      "a1": "The olives come entirely from our own groves in Carlentini and Lentini, in the province of Syracuse. A short supply chain, from tree to bottle, managed on the farm.",
+      "q2": "Is Badiula olive oil organic?",
+      "a2": "Yes, it is certified organic under Regulation (EU) 2018/848. No synthetic chemical treatments in the field.",
+      "q3": "What does cold extracted mean?",
+      "a3": "Cold extraction means the temperature never exceeds 27 °C during milling, fully preserving the oil’s aromas, polyphenols and nutritional qualities.",
+      "q4": "How should I store it?",
+      "a4": "Somewhere cool and dry, away from direct light. It is at its best within 12–18 months of the bottling date shown on the label.",
+      "q5": "Can I buy it online?",
+      "a5": "Yes, it is available in the online shop in several sizes, shipped across Italy and the European Union. A limited edition is also available during the harvest season."
+    },
+    "title1": "EVOO",
+    "title2": "LUCE DI",
+    "title3": "TERRA",
+    "subtitle": "Organic extra virgin olive oil from our groves in eastern Sicily",
+    "intro1": "Our organic extra virgin olive oil is born among the citrus and olive groves of Badiula, in the province of Syracuse. Organically grown olives, picked at the right ripeness and processed to preserve their aroma, freshness and sense of place.",
+    "intro2": "Luce di Terra oil tells the story of the same land that grows our citrus: a balanced flavour profile and a short supply chain managed entirely on the farm, from grove to bottle.",
+    "features": {
+      "name": "ABOUT THE OIL",
+      "slogan": "Fruity, grassy, Sicilian character in every drop",
+      "alt": "Badiula Luce di Terra organic extra virgin olive oil",
+      "cultivar": "Cultivar",
+      "cultivarValue": "A blend of native Sicilian varieties",
+      "category": "Category",
+      "categoryValue": "Organic extra virgin olive oil",
+      "area": "Production area",
+      "areaValue": "Carlentini and Lentini, province of Syracuse",
+      "harvest": "Harvest",
+      "harvestValue": "October – November, picked by hand and by machine",
+      "extraction": "Extraction",
+      "extractionValue": "Cold extracted within 24 hours of harvest",
+      "profile": "Tasting profile",
+      "profileValue": "Grassy notes, green fruitiness, balanced bitterness and pepperiness"
+    },
+    "uses": {
+      "name": "SUGGESTED USES",
+      "slogan": "Use it raw to lift any dish",
+      "alt": "Suggested uses for Luce di Terra extra virgin olive oil",
+      "lead": "Luce di Terra organic extra virgin olive oil is ideal for:",
+      "raw": "<b>Raw</b>: dressing salads, bruschetta and cooked vegetables",
+      "fish": "<b>Fish and carpaccio</b>: to bring out the freshness of the ingredients",
+      "pasta": "<b>Pasta and soups</b>: a final drizzle to enrich the dish",
+      "baking": "<b>Savoury and sweet baking</b>: where good oil makes the difference",
+      "tasting": "<b>Tasting</b>: try it by the spoonful to appreciate its aroma"
+    }
+  },
+  "luceBanner": {
+    "heading": "Shop the Luce di Terra\ncollection",
+    "sub": "Extra virgin olive oil and citrus marmalades are available in the online shop,\nshipped across Italy and the European Union. Gift boxes available too"
+  },
+  "marmalade": {
+    "faq": {
+      "q1": "What sets a marmalade apart from a jam?",
+      "a1": "Under European law (Directive 2001/113/EC), the term “marmalade” is reserved exclusively for citrus-based products. For all other fruit the correct name is “jam”. Our Luce di Terra marmalades meet this definition: they are made only with organic citrus grown on our own land.",
+      "q2": "Which citrus fruits go into your marmalades?",
+      "a2": "We use the citrus from our organic groves: PGI blood oranges (Tarocco and Moro), blond oranges, Femminello Siracusano lemons, bergamot and grapefruit. Each variety makes a marmalade with its own aroma, true to the fruit’s season.",
+      "q3": "Do they contain additives or preservatives?",
+      "a3": "No. The only ingredients are organic fruit, cane sugar and lemon juice. No additives, preservatives or colourings. Long shelf life comes from traditional cooking and pasteurising the jar.",
+      "q4": "How should I store the marmalades?",
+      "a4": "Somewhere cool and dry, away from direct light. Once opened, keep the jar in the fridge and use within 2–3 weeks. The best-before date is printed on the bottom of the jar.",
+      "q5": "Can I buy the marmalades online?",
+      "a5": "Yes, they are available in the online shop as single jars and in mixed boxes with seasonal pairings. We ship across Italy and the European Union, with packaging designed to protect the jars in transit."
+    },
+    "title1": "CITRUS",
+    "title2": "MARMALADES",
+    "title3": "LUCE DI TERRA",
+    "subtitle": "Organic citrus, crafted by hand: a true taste of the Sicilian seasons",
+    "intro1": "Our citrus marmalades are part of the Luce di Terra collection: they turn the freshness of Badiula’s organic harvests into bold, natural flavours rooted in the seasons and in Mediterranean tradition.",
+    "intro2": "They are made with fruit grown on our land in Carlentini and Lentini, picked at the right ripeness and crafted by hand. The only ingredients are organic fruit, cane sugar and lemon juice: nothing else.",
+    "range": {
+      "name": "OUR MARMALADES",
+      "slogan": "Every citrus, a different marmalade",
+      "alt": "Badiula Luce di Terra organic citrus marmalades",
+      "bloodOrange": "PGI Blood Orange",
+      "bloodOrangeText": "Tarocco and Moro: deep colour, sweet with winey notes",
+      "blondOrange": "Blond Orange",
+      "blondOrangeText": "Newhall and Lane Late: citrusy, fresh and delicate",
+      "lemon": "Femminello Lemon",
+      "lemonText": "Lively acidity and an intense scent, ideal with savoury pairings",
+      "bergamot": "Organic Bergamot",
+      "bergamotText": "Aromatic and refined, a real rarity outside Calabria and Sicily",
+      "grapefruit": "Organic Grapefruit",
+      "grapefruitText": "Fresh, bitter notes, perfect with aged cheese",
+      "formats": "220 g · 350 g · seasonal mixed box"
+    },
+    "craft": {
+      "name": "MADE BY HAND",
+      "slogan": "Slow cooking, respect for the fruit",
+      "alt": "Badiula marmalades being made by hand",
+      "text1": "We follow a traditional rhythm: slow cooking at low temperature to preserve the fruit’s natural aroma, without rushing the process with artificial thickeners.",
+      "text2": "Each batch is small and tied to the fruit in season. That means every jar is a little different: colour, texture and aroma change with the season and the citrus variety."
+    },
+    "editorial": {
+      "title": "Marmalade, not jam",
+      "text1": "This is not marketing: under European law (Directive 2001/113/EC), the term “marmalade” is reserved exclusively for products made with citrus. For all other fruit the correct name is “jam”.",
+      "text2": "Our Luce di Terra marmalades honour that definition in letter and spirit: they are made with organic citrus we grow ourselves in eastern Sicily, following the same philosophy behind everything Badiula produces. The land comes before the product, and you can taste it."
+    }
+  },
+  "certifications": {
+    "faq": {
+      "q1": "What does EU organic certification guarantee?",
+      "a1": "It guarantees that production uses no synthetic pesticides or fertilisers and no GMOs, and follows farming practices that respect biodiversity and soil, checked by accredited third-party bodies.",
+      "q2": "What does PGI require for Sicilian blood oranges?",
+      "a2": "The Protected Geographical Indication covers Tarocco, Moro and Sanguinello blood oranges grown in a defined area of eastern Sicily. It guarantees origin, permitted varieties and quality standards.",
+      "q3": "What is the GlobalG.A.P. GRASP add-on?",
+      "a3": "GRASP (GlobalG.A.P. Risk Assessment on Social Practice) is an add-on module that assesses a farm’s social practices: working conditions, workers’ rights, and health and safety in the field. International buyers routinely require it in their purchasing specifications.",
+      "q4": "Are Badiula’s certifications verified by third parties?",
+      "a4": "Yes. All certifications are issued and periodically audited by independent, internationally accredited certification bodies."
+    },
+    "qualityHtml": "<p><strong class=\"__0__\">GlobalG.A.P. (Good Agricultural Practice)</strong></p><p>The international standard for good agricultural practice, recognised by leading players in retail and food export.</p><p>Badiula holds two additional add-ons:</p><ul><li><strong>SPRING</strong> - Sustainable Programme for Irrigation and Groundwater use: a module on responsible water and groundwater management</li><li><strong>GRASP</strong> - GlobalG.A.P. Risk Assessment on Social Practice: a module on social responsibility, working conditions and farm workers’ rights</li></ul><p style=\"margin-top:1.5em\"><strong class=\"__1__\">ISO 22000</strong></p><p>The international certification for food safety management systems, applied to the whole production process from field to packing.</p>",
+    "awardsHtml": "<p>Since 2009 Badiula has been an accredited Educational Farm under Sicilian regional law, welcoming school classes, groups and visitors for educational activities on organic farming, environmental sustainability and local citrus culture.</p>",
+    "title": "CERTIFICATIONS",
+    "subtitle": "Certified quality, transparent supply chain",
+    "intro": "Our groves and supply chain are covered by a full set of international certifications for organic production, food safety, sustainable farming and social responsibility. Each one is the result of periodic audits by independent third parties.",
+    "organicTitle": "Organic",
+    "euOrganic": {
+      "title": "EU Organic",
+      "text": "All our crops are certified organic under Regulation (EU) 2018/848, which governs organic production in every Member State.",
+      "alt": "EU Organic - Regulation (EU) 2018/848"
+    },
+    "bioSuisse": {
+      "text": "The Swiss organic standard, among the strictest in the world, adds requirements beyond the EU regulation on biodiversity, soil management, animal welfare and overall sustainability."
+    },
+    "bannerAlt": "Badiula citrus selected to quality and food safety standards",
+    "qualityTitle": "QUALITY AND FOOD SAFETY",
+    "originTitle": "Protected origin",
+    "igp": {
+      "title": "Arancia Rossa di Sicilia PGI",
+      "text": "Badiula is a member of the Arancia Rossa di Sicilia PGI Protection Consortium. This European recognition protects the Tarocco, Moro and Sanguinello varieties grown in the heartland of Sicilian blood oranges (provinces of Catania, Syracuse and Enna).",
+      "alt": "Arancia Rossa di Sicilia PGI Protection Consortium"
+    },
+    "district": {
+      "title": "Sicilian Citrus District",
+      "text": "An active member of the Sicilian Citrus Production District, which brings together quality Sicilian citrus growers and promotes research, innovation and development projects for the sector.",
+      "alt": "Sicilian Citrus Production District"
+    },
+    "awardsTitle": "Further recognition",
+    "farmTitle": "Accredited Educational Farm",
+    "farmAlt": "Cattle at Badiula’s accredited Educational Farm"
+  },
+  "supplyChain": {
+    "faq": {
+      "q1": "What does “blockchain-traced supply chain” mean?",
+      "a1": "Every production step, from picking a batch in the field to packing it, is permanently recorded on a blockchain. End customers and buyers can check the product’s origin and journey at any time.",
+      "q2": "Does Badiula pack its citrus in-house?",
+      "a2": "Yes. Sorting, sizing, packing and storage all happen at our processing centre in Carlentini, minutes from the groves.",
+      "q3": "Do you offer custom packaging for buyers?",
+      "a3": "Yes, we can handle custom packaging and private label for trade partners. Contact our B2B team for details.",
+      "q4": "Can I buy the olive oil online?",
+      "a4": "Yes, our oil is available online in mixed formats, shipped across Italy and the European Union during the harvest season."
+    },
+    "section1Html": "<p>Badiula’s new processing centre, about 2,000 square metres, sits within our farm in Carlentini, a few hundred metres from the groves. With field and warehouse so close, fruit is processed straight away, preserving its freshness and flavour.</p><p>The centre handles four core activities:</p><ul><li><strong>Sorting:</strong> manual and optical quality control of picked fruit</li><li><strong>Sizing:</strong> grading by size and commercial format</li><li><strong>Packing:</strong> standard formats or custom packaging on request</li><li><strong>Storage:</strong> controlled conditions, in compliance with current regulations</li></ul>",
+    "section2Html": "<p>Our supply chain is certified with blockchain technology: every stage of production is recorded in a permanent, verifiable way, from picking each batch in the field to the final pack.</p><p>Buyers and consumers get digital proof of the product’s origin, variety, harvest date and processing path. Supply chain blockchain is becoming a standard in quality food, a guarantee for export, specialist retail and premium channels.</p>",
+    "section3Html": "<p>The processing centre is designed to receive and handle significant volumes, ensuring efficiency, continuity of supply and direct control over every step of the chain.</p><p>This matters especially to our B2B partners (specialist retail, large-scale retail, hospitality, importers), who can rely on a yearly availability calendar aligned with the seasons of our varieties.</p>",
+    "title1": "SUPPLY CHAIN",
+    "title2": "& PROCESSING",
+    "subtitle": "A short, in-house supply chain, certified on blockchain",
+    "intro": "We manage every stage of Badiula production in-house, from picking in the field to shipping to the customer. This lets us guarantee full traceability along the way, certified with blockchain technology, and keep quality under control at every step.",
+    "section1Title": "The Carlentini processing centre",
+    "section1Alt": "Badiula processing centre in Carlentini",
+    "central1": "From tree",
+    "section2Title": "Blockchain traceability",
+    "section2Alt": "Hand-picking Badiula citrus, traced from field to packing",
+    "section3Title": "Reliable supply and capacity",
+    "section3Alt": "Front view of the Badiula processing centre",
+    "central2": "to packing"
+  },
+  "innovation": {
+    "faq": {
+      "q1": "What does “agriculture 4.0” mean?",
+      "a1": "An approach that brings digital technology (sensors, IoT, artificial intelligence, blockchain) into traditional farming to make it more efficient, sustainable and traceable.",
+      "q2": "How does Badiula use field data?",
+      "a2": "We analyse soil moisture, temperature and water demand to optimise irrigation, anticipate climate stress and cut unnecessary work in the field. It is precision agriculture in practice.",
+      "q3": "What is the University of Catania’s “Water Project”?",
+      "a3": "A research project on mindful water management in farming, using drones, WebGIS and monitoring systems. Badiula is one of the participating farms."
+    },
+    "section1Html": "<p>Our groves are equipped with an integrated system of:</p><ul><li><strong>IoT sensors</strong> monitoring soil moisture, temperature and solar radiation</li><li><strong>On-farm weather stations</strong> continuously recording local climate data</li><li><strong>Digital data platforms</strong> combining environmental and agronomic information</li><li><strong>Predictive systems</strong> anticipating water stress, weather events and the need for agronomic action</li></ul><p>These tools let us make <strong>data-driven decisions</strong>, reducing water, energy and unnecessary work in the field.</p>",
+    "terms": {
+      "sensors": "IoT sensors",
+      "stations": "On-farm weather stations",
+      "platforms": "Digital data platforms",
+      "predictive": "Predictive systems",
+      "decisions": "data-driven decisions",
+      "decisionsAlt": "data-driven choices"
+    },
+    "partners": {
+      "university": "University of Catania",
+      "district": "Sicilian Citrus Production District"
+    },
+    "section2Html": "<p>Blockchain applied to the supply chain gives full traceability and transparency across production, from growing to packing. End customers and buyers get permanent digital proof of the product’s origin and journey.</p><p>For us, agriculture 4.0 is not the opposite of tradition: it is how we protect and extend farming knowledge built over four generations. Field sensors help our agronomists work better, not work less. Blockchain gives consumers transparency about a product that remains artisanal in its farming choices and harvest.</p>",
+    "section3Html": "<p>Innovation at Badiula does not happen in isolation: we work closely with the research community through established partnerships.</p><p><strong>University of Catania</strong></p><p>Research on climate and water management for Sicilian citrus groves. Recent projects include the Climate Project and the Water Project, which brought drones, WebGIS and predictive systems to the farm.</p><p><strong>Sicilian Citrus Production District</strong></p><p>As an active member of the District, we take part in research and development initiatives for the regional citrus sector.</p>",
+    "title": "INNOVATION 4.0",
+    "subtitle": "Sensors, blockchain, precision agriculture:\ntechnology in service of the land",
+    "intro": "Precision agriculture is one of the pillars of how Badiula works. We do not see technology as a replacement for traditional farm work, but as a way to make it more efficient, more respectful of resources and more traceable. For us, technology does not replace the land: it works alongside it.",
+    "section1Title": "Field monitoring",
+    "section1Alt": "Field monitoring in Badiula’s citrus groves",
+    "section2Title": "Supply chain blockchain",
+    "section2Alt": "Blockchain traceability for Badiula produce, from fruit to packing",
+    "section3Title": "Research and partnerships",
+    "section3Alt": "Agronomic research and hand-picking in Badiula’s groves"
+  },
+  "sustainability": {
+    "faq": {
+      "q1": "What does “zero-emission warehouse” mean?",
+      "a1": "Processing and internal handling produce no direct CO₂ emissions, thanks to self-generated renewable energy (solar plus storage) and electric vehicles for farm operations.",
+      "q2": "How much does Badiula’s solar plant produce?",
+      "a2": "The plant has a rated output of 200 kW, backed by a 400 kW storage system that lets us draw on stored energy at peak production times.",
+      "q3": "How do you manage irrigation water?",
+      "a3": "We collect water in two farm ponds, use drip irrigation across all 120 hectares, and rely on soil moisture sensors that adjust watering to what the trees actually need."
+    },
+    "section1Html": "<p>Our processing centre in Carlentini is designed to run with zero emissions. Internal handling relies on electric vehicles, as does transport between fields and warehouse, carried out with electric trucks.</p><p><strong>Solar plant and energy storage</strong></p><p>The energy system is powered by:</p><ul><li>200 kW solar plant installed on the processing centre roofs</li><li>400 kW storage system that saves energy produced during the day for use at operating peaks</li></ul><p>This setup makes our centre energy self-sufficient and low impact, drastically reducing reliance on fossil fuels.</p>",
+    "section2Html": "<p>Water management is one of the most critical issues in Mediterranean farming, even more so as the climate changes. Badiula uses three integrated solutions:</p><ul><li>Two farm ponds to collect and store water</li><li>Drip irrigation across all 120 cultivated hectares to optimise water use</li><li>Smart climate monitoring systems with field sensors and weather stations</li></ul><p>Our water solutions were developed in part through collaboration with the Sicilian Citrus Production District and the University of Catania.</p><p><strong class=\"__0__\">A low-impact supply chain</strong></p><p>The whole Badiula supply chain is designed to minimise environmental impact: short distances (just a few kilometres from harvest to processing), optimised packaging and electric road transport for internal routes.</p>",
+    "title": "SUSTAINABILITY",
+    "subtitle": "Renewable energy, smart water management, zero emissions",
+    "intro1": "Environmental sustainability is built into Badiula’s way of producing. We follow responsible farming principles that combine renewable energy, efficient water management and a steady reduction of environmental impact across the supply chain.",
+    "intro2": "This is not an emissions “offsetting” programme: it is a structural choice that starts with the design of the processing centre and extends to the daily care of our groves.",
+    "section1Title": "Zero-emission warehouse",
+    "section1Alt": "Front view of the Badiula processing centre, with solar panels on the roof",
+    "terms": {
+      "solarTitle": "Solar plant and energy storage",
+      "solar": "200 kW solar plant",
+      "storage": "400 kW storage system",
+      "lowImpact": "A low-impact supply chain",
+      "ponds": "Two farm ponds",
+      "drip": "Drip irrigation",
+      "monitoring": "Smart climate monitoring systems",
+      "selfSufficient": "energy self-sufficient"
+    },
+    "section2Title": "Water resource management",
+    "section2Alt": "Drip irrigation and water management in Badiula’s citrus groves"
+  },
+  "company": {
+    "quote": "THE LAND\nTEACHES US\nPATIENCE",
+    "visionLabel": "Vision",
+    "visionBody": "To develop a farming model that brings out the best of Sicily through high-quality organic produce, technological innovation and environmental sustainability. We believe in agriculture that can evolve without losing its bond with the land, championing biodiversity, farming culture and Mediterranean identity.",
+    "missionLabel": "Mission",
+    "missionBody": "To grow organic Sicilian citrus with quality, traceability and sustainability across the whole supply chain. Through renewable energy, precision agriculture and climate monitoring, we work every day to reduce the environmental impact of production and make our groves more efficient.",
+    "label": "Company",
+    "title": "Four generations,\none land",
+    "philosophyAlt": "Aerial view of the Badiula citrus grove",
+    "quoteLabel": "Quote",
+    "cultureAlt": "Badiula citrus groves at sunset",
+    "manifestoLabel": "Manifesto",
+    "droneAlt": "Aerial view of the Badiula land, Carlentini",
+    "territoryAlt": "Between the sea and Mount Etna - Badiula",
+    "mapTitle": "Badiula location - C.da Badiula San Leonardo, Carlentini (SR)",
+    "heroBody": "Badiula is an organic farm in Carlentini, in the province of Syracuse.\n\nIt covers more than 120 hectares in the heart of eastern Sicily, one of the Mediterranean’s finest areas for growing citrus.\n\nThe Di Giorgio family’s business took shape in the 1970s, at first devoted to traditional citrus growing.",
+    "philosophyBody": "Over time the farm has grown and evolved, developing an approach that combines farming experience, environmental sustainability and technological innovation.\n\nToday Badiula is a modern organic farm committed to quality, traceability and responsible use of natural resources, with a supply chain that brings together precision agriculture, renewable energy and advanced crop monitoring.",
+    "cultureTitle": "There are places where\nfarming is not\njust production,\nbut culture, memory and\nidentity.",
+    "cultureBody": "Badiula was born of an ancient land in the heart of eastern Sicily, where light filters through the citrus groves and every harvest tells of the deep bond between people and nature.\n\nFor more than four generations we have farmed this land with respect, keeping alive a knowledge made of slow gestures, observation and balance. We believe in farming that can evolve without losing its authenticity. That is why, for us, technology does not replace the land: it works alongside it.",
+    "manifesto": "We don’t chase excess. We seek balance.\nWe don’t just grow citrus.\nWe cultivate a different way of living the land.",
+    "territoryTitle": "Between the sea and Mount Etna",
+    "territoryBody": "Our farmland stretches between Carlentini and Lentini, in the province of Syracuse, an area that has grown citrus for centuries. The Mediterranean climate, fertile soils and the influence of Mount Etna create ideal conditions for high-quality citrus."
+  },
+  "groves": {
+    "title": "OUR GROVES",
+    "subtitle": "Five organic crops, one natural rhythm of the seasons",
+    "gridTitle": "OUR PRODUCE",
+    "intro1": "Our groves cover more than 120 hectares between Carlentini and Lentini, in the province of Syracuse, a unique area for Sicilian citrus. The Mediterranean climate, fertile soils and the influence of Mount Etna create ideal conditions for high-quality organic citrus.",
+    "intro2": "We grow five main crops: PGI Sicilian blood oranges, blond oranges, lemons, bergamot and grapefruit. Each harvest follows the fruit’s natural season to preserve its freshness, aroma and flavour."
+  },
+  "lucePage": {
+    "title": "LUCE DI TERRA",
+    "subtitle": "The Badiula signature for olive oil and the flavours of the land",
+    "linesTitle": "THE TWO LINES",
+    "oilTitle": "Extra Virgin Olive Oil",
+    "oilText": "Cold extracted within 24 hours of harvest, from our olive groves in Carlentini. Fruity, grassy, Sicilian character in every drop.",
+    "marmaladeTitle": "Citrus Marmalades",
+    "marmaladeText": "Just organic fruit, sugar and artisan care. The seasons of our citrus turned into bold, natural flavours.",
+    "chainTitle": "A supply chain that starts in the field",
+    "oilCategory": "Organic · Eastern Sicily",
+    "oilPrice": "From €12.00",
+    "marmaladeCategory": "Natural · PGI citrus",
+    "marmaladePrice": "From €6.50",
+    "chain1": "Everything in Luce di Terra starts on our land in Carlentini and Lentini.",
+    "chain2": "Sicilian olive varieties grown alongside the citrus groves, and organic citrus picked at the right ripeness and made into marmalade.",
+    "chain3": "That is the advantage of a short, integrated supply chain: from harvest to bottle or jar, the produce travels just a few kilometres in a few days, keeping it whole and fresh.",
+    "bannerAlt": "Luce di Terra - Badiula olive oil and marmalades",
+    "bannerTitle": "Shop the Luce di Terra collection",
+    "bannerText": "Extra virgin olive oil and citrus marmalades are available in the online shop, shipped across Italy and the European Union. Gift boxes available too.",
+    "intro1": "Alongside our organic citrus comes Luce di Terra, the Badiula collection devoted to organic extra virgin olive oil and Sicilian citrus marmalades. It brings the authentic flavours of our land into everyday life, through careful preparation and ingredients grown on our own land in eastern Sicily.",
+    "intro2": "The philosophy is simple: honour the ingredients through slow gestures, respect for the land and methods that stay true to their origin. Luce di Terra is where farming tradition, sustainability and the pursuit of quality meet."
+  },
+  "privacy": {
+    "title": "Privacy Policy",
+    "controllerTitle": "1. Data controller",
+    "controller": "The data controller is <b>Agriturismi Badiula Soc. Cons. A.r.l</b>, VAT no. <b>01796500898</b>, with registered office at C.da Badiula San Leonardo, 96013 Carlentini (SR), Italy. You can contact us using the form at the bottom of the website.",
+    "dataTitle": "2. Data processed and purposes",
+    "dataLogs": "Browsing data and technical logs, managed by our hosting provider Vercel, to keep the website secure.",
+    "dataContact": "Data you provide through the contact form (name, email, phone, message), to respond to your request.",
+    "dataNewsletter": "The email address you provide to subscribe to the newsletter, processed on the basis of consent. You can withdraw consent at any time using the unsubscribe link in our emails.",
+    "dataAnalytics": "Browsing data collected through Google Analytics, enabled only with prior consent: see the Cookie Policy.",
+    "recipientsTitle": "3. Recipients and transfers",
+    "recipients": "Data may be processed by Vercel Inc. (hosting), WordPress (content management), Resend (delivery of contact form and newsletter emails, subscriber management) and Google LLC (Analytics, Search Console), including outside the European Economic Area, on the basis of the Standard Contractual Clauses adopted by each provider.",
+    "retentionTitle": "4. Retention",
+    "retention": "Data is kept for as long as needed for the purposes stated and in compliance with legal obligations.",
+    "rightsTitle": "5. Your rights",
+    "rights": "You can exercise your rights of access, rectification, erasure, restriction, objection, portability and withdrawal of consent under the GDPR at any time, using the website’s contact form. You also have the right to lodge a complaint with the Italian Data Protection Authority (Garante per la protezione dei dati personali): <link>www.garanteprivacy.it</link>.",
+    "updatedDate": "27 November 2026"
+  },
+  "cookiePolicy": {
+    "title": "Cookie Policy",
+    "whatTitle": "1. What cookies are",
+    "what": "Cookies are small files that a website can store on or read from your device, to recognise you or remember your preferences while you browse.",
+    "categoriesTitle": "2. Categories used on this website",
+    "technical": "Technical / strictly necessary: basic website functions, always on.",
+    "preferences": "Preferences: stores your cookie consent choice.",
+    "analytics": "Analytics: Google Analytics, enabled only after explicit consent.",
+    "noMarketing": "The website uses no marketing or profiling cookies and no third-party content (maps, video, social embeds, chat).",
+    "consentTitle": "3. Managing consent",
+    "consent": "On your first visit only technical tools are active. Google Analytics is not loaded until you choose “Accept” in the banner. Closing the banner with × counts as a refusal. Your choice is saved and you will not be asked again for about 6 months. You can change it at any time using the “Manage cookie preferences” link in the website footer.",
+    "browserTitle": "4. Managing cookies in your browser",
+    "browser": "You can also manage or delete cookies in your browser settings. Disabling technical cookies may affect some website features. See also the <link>Privacy Policy</link>.",
+    "updatedDate": "29 July 2026"
+  },
+  "a11y": {
+    "mainNav": "Main navigation",
+    "closeMenu": "Close menu",
+    "openMenu": "Open menu",
+    "home": "Badiula – Home",
+    "search": "Search",
+    "navMenu": "Navigation menu",
+    "mainMenu": "Main menu",
+    "mainItems": "Main sections",
+    "backToMain": "Back to main menu",
+    "promo": "Promotion",
+    "promoAlt": "Luce di Terra – Sicilian olive oil and citrus",
+    "closeSearch": "Close search",
+    "processingCentre": "Aerial view of the Badiula processing centre",
+    "sicily": "Sicily",
+    "luceAlt": "Luce di Terra - Badiula extra virgin olive oil and marmalades",
+    "backToTop": "Back to top",
+    "language": "Language"
+  },
+  "search": {
+    "placeholder": "Search for products or information"
+  },
+  "megaMenu": {
+    "discover": "EXPLORE THE LINE",
+    "oil": "EXTRA VIRGIN OLIVE OIL",
+    "marmalade": "CITRUS MARMALADE",
+    "promoLabel": "Luce di Terra promotion"
+  },
+  "pnrr": {
+    "euAlt": "Funded by the European Union NextGenerationEU",
+    "ministryAlt": "Italian Ministry of Agriculture, Food Sovereignty and Forests",
+    "description": "Logistics contracts for the agri-food, fisheries and aquaculture, forestry, floriculture and nursery sectors<br></br>Ministerial Decree of 13 June 2022",
+    "project": "PROJECT FUNDED BY THE NRRP (PNRR) – MISSION 2 – COMPONENT 1 – INVESTMENT 2.1<br></br>Logistics development for the agri-food, fisheries and aquaculture, forestry, floriculture and nursery sectors",
+    "applicant": "APPLICANT: Agriturismi Badiula SCARL<br></br>CUP: C15H24004140008<br></br>COR: 2238573"
+  },
+  "construction": {
+    "title": "SITE UNDER CONSTRUCTION"
+  },
+  "cookieBanner": {
+    "label": "Cookie preferences",
+    "close": "Close",
+    "text": "This website uses necessary technical cookies. With your consent it may also use analytics cookies (Google Analytics) to understand how the site is used. You can accept or reject them; closing this banner keeps only the necessary tools active. <link>Cookie Policy</link>",
+    "reject": "Reject",
+    "accept": "Accept",
+    "manage": "Manage cookie preferences"
+  },
+  "shopHero": {
+    "title": "THE TRUE TASTE\nOF SICILY",
+    "subtitle": "Straight from the grower",
+    "intro": "The Badiula online shop was created to build a direct relationship between farm and customer.",
+    "luceText": "Badiula’s signature collection devoted to extra virgin olive oil and to produce that holds the truest essence of our land.",
+    "available": "products available"
+  },
+  "shopCatalog": {
+    "products": {
+      "arance-rosse-igp": {
+        "name": "Blood Oranges PGI",
+        "subtitle": "The fruit that stands for our land, kissed by the sun and the volcano",
+        "description": "Deep red flesh rich in anthocyanins. Sweet and slightly tart, a symbol of eastern Sicily."
+      },
+      "arance-bionde": {
+        "name": "Blond Oranges",
+        "subtitle": "The bright sweetness of our juicing oranges",
+        "description": "Juicy and fragrant, perfect for squeezing. A classic of our winter harvest."
+      },
+      "limone-femminello": {
+        "name": "Femminello Siracusano Lemon",
+        "subtitle": "The fragrant gold of the Ionian coast",
+        "description": "Intense aroma and peel rich in essential oils. A PGI treasure from the Syracuse area."
+      },
+      "bergamotto": {
+        "name": "Organic Bergamot",
+        "subtitle": "A rare citrus with an unmistakable scent",
+        "description": "A fresh citrus fragrance, rare and precious. Ideal for food and cosmetic use."
+      },
+      "pompelmo": {
+        "name": "Organic Grapefruit",
+        "subtitle": "Thirst-quenching freshness from the heart of Sicily",
+        "description": "A balance of sweet and bitter, juicy and refreshing. Grown without pesticides."
+      },
+      "marmellata-arance-rosse": {
+        "name": "Blood Orange Marmalade",
+        "subtitle": "Organic marmalade made with our PGI blood oranges",
+        "description": "Made with organic fruit grown in our own fields, with no preservatives."
+      },
+      "olio-evo": {
+        "name": "Luce di Terra EVOO",
+        "subtitle": "Organic extra virgin olive oil, cold extracted",
+        "description": "Fruity, grassy, Sicilian character in every drop. A short supply chain, from tree to bottle."
+      },
+      "pesto-carciofi-siciliano": {
+        "name": "Sicilian Artichoke Pesto",
+        "subtitle": "The bold taste of artichokes from our land",
+        "description": "Sicilian artichokes prepared by hand, with no preservatives. Perfect on crostini or pasta."
+      },
+      "pesto-pomodori-secchi": {
+        "name": "Sun-Dried Tomato Pesto",
+        "subtitle": "Mediterranean flavour concentrated in the sun",
+        "description": "Dried tomatoes prepared the traditional way, for a rich, savoury sauce."
+      },
+      "confettura-peperoncini": {
+        "name": "Chilli Jam",
+        "subtitle": "A spicy touch for your table",
+        "description": "A bold extra jam, ideal with aged cheese and meats."
+      },
+      "confettura-fichi-dindia": {
+        "name": "Prickly Pear Jam",
+        "subtitle": "The exotic sweetness of Sicilian prickly pears",
+        "description": "Made with prickly pears picked fully ripe, naturally sweet."
+      },
+      "marmellata-limoni-verdelli": {
+        "name": "Verdello Lemon Marmalade",
+        "subtitle": "A rare citrus with an intense flavour",
+        "description": "Sicilian Verdello lemons turned into an aromatic, lively artisan marmalade."
+      }
+    },
+    "badges": {
+      "IGP": "PGI",
+      "Bio": "Organic",
+      "Stagionale": "Seasonal",
+      "Artigianale": "Artisan",
+      "Luce di Terra": "Luce di Terra"
+    },
+    "formats": {
+      "Box 5 kg": "5 kg box",
+      "Box 10 kg": "10 kg box",
+      "Box 15 kg": "15 kg box",
+      "Box 3 kg": "3 kg box",
+      "Vasetto 230 g": "230 g jar",
+      "Cofanetto 3 vasetti": "3-jar gift box",
+      "Bottiglia 250 ml": "250 ml bottle",
+      "Bottiglia 500 ml": "500 ml bottle",
+      "Bottiglia 750 ml": "750 ml bottle",
+      "Vasetto 190 g": "190 g jar"
+    }
+  },
+  "legal": {
+    "updated": "Last updated: {date}"
+  },
+  "newsletterEmail": {
+    "subject": "Thanks for subscribing to the Badiula newsletter",
+    "text": "Thanks for subscribing to the Badiula newsletter.\n\nIf you didn’t sign up, or no longer want to receive it, you can unsubscribe here:"
+  },
+  "meta": {
+    "default": {
+      "title": "Badiula - Organic Citrus from Sicily",
+      "description": "Badiula organic farm: four generations growing Sicilian citrus between Carlentini and Syracuse.",
+      "ogDescription": "Four generations, one land.",
+      "keywords": [
+        "organic citrus",
+        "blood oranges",
+        "Sicily",
+        "Badiula",
+        "PGI"
+      ]
+    },
+    "home": {
+      "title": "Badiula - Organic Farm and Sicilian Citrus",
+      "description": "Badiula organic farm: four generations growing Sicilian citrus between Carlentini and Syracuse."
+    },
+    "azienda": {
+      "title": "Our Company - Badiula",
+      "description": "Badiula is an organic farm in Carlentini, in the province of Syracuse, Sicily."
+    },
+    "certificazioni": {
+      "title": "Certifications - Badiula",
+      "description": "Certified quality and a transparent supply chain: EU organic, PGI, GlobalG.A.P. and ISO 22000."
+    },
+    "coltivazioni": {
+      "title": "Our Groves - Badiula",
+      "description": "Five organic crops: PGI blood oranges, blond oranges, lemons, bergamot and grapefruit grown between Carlentini and Lentini."
+    },
+    "luceDiTerra": {
+      "title": "Luce di Terra - Badiula",
+      "description": "Badiula’s line of organic extra virgin olive oil and Sicilian citrus marmalades."
+    },
+    "sostenibilita": {
+      "title": "Sustainability - Badiula",
+      "description": "Renewable energy, smart water management and zero-emission processing."
+    },
+    "innovazione": {
+      "title": "Innovation 4.0 - Badiula",
+      "description": "Sensors, blockchain and precision agriculture: technology in service of the land."
+    },
+    "filiera": {
+      "title": "Supply Chain and Processing - Badiula",
+      "description": "A short supply chain, managed in-house and certified on blockchain."
+    },
+    "shop": {
+      "title": "Shop - Badiula",
+      "description": "Buy organic Sicilian citrus, Luce di Terra extra virgin olive oil and citrus marmalades online. Shipping across Italy and the EU."
+    },
+    "privacy": {
+      "title": "Privacy Policy - Badiula",
+      "description": "How the Badiula website processes personal data."
+    },
+    "cookie": {
+      "title": "Cookie Policy - Badiula",
+      "description": "How the Badiula website uses cookies and similar tools."
+    },
+    "newsletter": {
+      "title": "Newsletter - Badiula"
+    },
+    "bloodOranges": {
+      "title": "Sicilian Blood Oranges PGI - Badiula",
+      "description": "Organic Tarocco and Moro blood oranges PGI, grown between Carlentini and Lentini. Harvested December to April."
+    },
+    "blondOranges": {
+      "title": "Sicilian Blond Oranges - Badiula",
+      "description": "Organic Newhall and Lane Late navel oranges from Sicily, in season November to June."
+    },
+    "lemon": {
+      "title": "Femminello Siracusano Lemon - Badiula",
+      "description": "Organic Femminello Siracusano lemons from Sicily, with fragrant peel and abundant juice."
+    },
+    "bergamot": {
+      "title": "Organic Sicilian Bergamot - Badiula",
+      "description": "Organic bergamot grown in Sicily for fine dining, pastry, mixology and cosmetics."
+    },
+    "grapefruit": {
+      "title": "Organic Pink Grapefruit - Badiula",
+      "description": "Organic Star Ruby pink grapefruit from Sicily, harvested January to April."
+    },
+    "oliveOil": {
+      "title": "Luce di Terra Extra Virgin Olive Oil - Badiula",
+      "description": "Organic extra virgin olive oil from our groves in eastern Sicily, cold extracted."
+    },
+    "marmalade": {
+      "title": "Luce di Terra Citrus Marmalades - Badiula",
+      "description": "Artisan marmalades made with organic Sicilian citrus, cane sugar and lemon juice."
+    }
   }
 }

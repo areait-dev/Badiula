@@ -1,4 +1,4 @@
-import { getLocale } from 'next-intl/server';
+import { getLocale, getTranslations } from 'next-intl/server';
 import Logo from '@/components/Logo';
 import BannerPNRR from '@/components/BannerPNRR';
 import FooterForm from '@/components/FooterForm';
@@ -8,12 +8,14 @@ import CookiePreferencesLink from '@/components/CookiePreferencesLink';
 import styles from './Footer.module.css';
 
 export default async function Footer() {
+  const t = await getTranslations();
+
   const [locale, opts] = await Promise.all([getLocale(), getGlobalOptions()]);
   const it = locale === 'it';
 
   const quote = (it ? opts.footerQuoteIt : opts.footerQuoteEn) ||
-    'Non produciamo\nsemplicemente agrumi,\ncoltiviamo un modo\ndiverso di vivere la terra';
-  const formTitle = (it ? opts.footerFormTitleIt : opts.footerFormTitleEn) || 'Inviaci un messaggio';
+    t('footer.quote');
+  const formTitle = (it ? opts.footerFormTitleIt : opts.footerFormTitleEn) || t('footer.formTitle');
   const indirizzo = opts.indirizzo || 'C.da Badiula San Leonardo\n96013 Carlentini (SR)';
   const pIva = opts.pIva || '01796500898';
   const facebook = opts.facebook || 'https://facebook.com/badiula';
@@ -29,24 +31,23 @@ export default async function Footer() {
           <div className={styles.logo}><Logo size={44} light /></div>
           <p className={`body-2 ${styles.info}`}>
             Agriturismi Badiula Soc. Cons. A.r.l
-            <br />
-            Partita IVA: {pIva}
+            <br />{t('footer.vat')}{' '}{pIva}
             <br />
             {indirizzo.split('\n').map((line, i) => (
               <span key={i}>{line}{i < indirizzo.split('\n').length - 1 && <br />}</span>
             ))}
           </p>
           <div className={styles.social}>
-            <a href={facebook} aria-label="Seguici su Facebook" target="_blank" rel="noopener noreferrer">
+            <a href={facebook} aria-label={t('footer.facebook')} target="_blank" rel="noopener noreferrer">
               <svg aria-hidden="true" focusable="false" width={32} height={32}><use href="/social-icons.svg#icon-facebook" /></svg>
             </a>
-            <a href={linkedin} aria-label="Seguici su LinkedIn" target="_blank" rel="noopener noreferrer">
+            <a href={linkedin} aria-label={t('footer.linkedin')} target="_blank" rel="noopener noreferrer">
               <svg aria-hidden="true" focusable="false" width={32} height={32}><use href="/social-icons.svg#icon-linkedin" /></svg>
             </a>
-            <a href={instagram} aria-label="Seguici su Instagram" target="_blank" rel="noopener noreferrer">
+            <a href={instagram} aria-label={t('footer.instagram')} target="_blank" rel="noopener noreferrer">
               <svg aria-hidden="true" focusable="false" width={32} height={32}><use href="/social-icons.svg#icon-instagram" /></svg>
             </a>
-            <a href={whatsapp} aria-label="Scrivici su WhatsApp" target="_blank" rel="noopener noreferrer">
+            <a href={whatsapp} aria-label={t('footer.whatsapp')} target="_blank" rel="noopener noreferrer">
               <svg aria-hidden="true" focusable="false" width={32} height={32}><use href="/social-icons.svg#icon-whatsapp" /></svg>
             </a>
           </div>

@@ -21,6 +21,7 @@ interface ProductionsProps {
 
 export default function Productions({ title = '', subtitle = '' }: ProductionsProps) {
   const t          = useTranslations('productions');
+  const tCatalog   = useTranslations('catalog');
   const wrapperRef = useRef<HTMLDivElement>(null);
   const trackRef   = useRef<HTMLDivElement>(null);
 
@@ -108,7 +109,7 @@ export default function Productions({ title = '', subtitle = '' }: ProductionsPr
                 {PRODUCT_PHOTOS[p.slug] ? (
                   <Image
                     src={PRODUCT_PHOTOS[p.slug]}
-                    alt={p.name}
+                    alt={tCatalog(`${p.slug}.name`)}
                     fill
                     sizes="(max-width: 768px) 90vw, 560px"
                     style={{ objectFit: 'cover' }}
@@ -120,13 +121,13 @@ export default function Productions({ title = '', subtitle = '' }: ProductionsPr
               </div>
               <div className={styles.titleBox}>
                 <h3>
-                  {splitTitle(p.name).map((part, j) => (
+                  {splitTitle(tCatalog(`${p.slug}.name`)).map((part, j) => (
                     <span key={j}>{part}<br /></span>
                   ))}
                 </h3>
               </div>
               <div className={styles.descBox}>
-                <p>{p.description}</p>
+                <p>{tCatalog(`${p.slug}.description`)}</p>
               </div>
               <Link className={styles.cta} href={`/coltivazioni/${p.slug}`}>
                 <span>{t('more')}</span>

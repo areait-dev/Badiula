@@ -24,6 +24,8 @@ export default function Territorio({
   p3Heading = '',
   p3Body = '',
 }: TerritorioProps) {
+  const tx = useTranslations();
+
   const t = useTranslations('about');
 
   return (
@@ -41,7 +43,7 @@ export default function Territorio({
         <div className={styles.mapCol}>
           <Image
             src="/images/sicilia.png"
-            alt="Sicilia"
+            alt={tx('a11y.sicily')}
             width={360}
             height={360}
             className={styles.map}

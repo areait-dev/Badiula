@@ -428,7 +428,7 @@
         {
           "param": "page",
           "operator": "==",
-          "value": "home"
+          "value": "10"
         }
       ]
     ],

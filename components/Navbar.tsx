@@ -1,11 +1,12 @@
 'use client';
 
 import { useEffect, useState } from 'react';
-import { useLocale, useTranslations } from 'next-intl';
-import { Link, usePathname, useRouter } from '@/i18n/routing';
+import { useTranslations } from 'next-intl';
+import { Link } from '@/i18n/routing';
 import Image from 'next/image';
 import Logo from '@/components/Logo';
 import MegaMenu from '@/components/MegaMenu';
+import LanguageSwitcher from '@/components/LanguageSwitcher';
 import styles from './Navbar.module.css';
 
 /* ── Struttura dati del menu ── */
@@ -15,10 +16,9 @@ type NavItem =
   | { label: string; arrow: true; submenuKey: string };
 
 export default function Navbar() {
+  const tx = useTranslations();
+
   const t = useTranslations('nav');
-  const locale = useLocale();
-  const pathname = usePathname();
-  const router = useRouter();
 
   const [open, setOpen]           = useState(false);
   const [activeKey, setActiveKey] = useState<string | null>(null);
@@ -45,10 +45,6 @@ export default function Navbar() {
   const closeAll = () => {
     setOpen(false);
     setActiveKey(null);
-  };
-
-  const switchLocale = (next: 'it' | 'en') => {
-    if (next !== locale) router.replace(pathname, { locale: next });
   };
 
   /* voci di primo livello */
@@ -88,11 +84,11 @@ export default function Navbar() {
   return (
     <>
       {/* ── Barra di navigazione ── */}
-      <nav className={styles.navbar} aria-label="Navigazione principale">
+      <nav className={styles.navbar} aria-label={tx('a11y.mainNav')}>
         <div className={styles.side}>
           <button
             className={`${styles.hamburger} ${open ? styles.open : ''}`}
-            aria-label={open ? 'Chiudi menu' : 'Apri menu'}
+            aria-label={open ? tx('a11y.closeMenu') : tx('a11y.openMenu')}
             aria-expanded={open}
             aria-controls="fullscreen-menu"
             onClick={() => setOpen((v) => !v)}
@@ -103,20 +99,20 @@ export default function Navbar() {
         </div>
 
         <div className={styles.center}>
-          <Link href="/" aria-label="Badiula – Home">
+          <Link href="/" aria-label={tx('a11y.home')}>
             <Logo size={79} showText />
           </Link>
         </div>
 
         <div className={`${styles.side} ${styles.right}`}>
-          <button className={styles.search} aria-label="Cerca" onClick={() => setSearchOpen(true)}>
+          <button className={styles.search} aria-label={tx('a11y.search')} onClick={() => setSearchOpen(true)}>
             <svg width="18" height="18" viewBox="0 0 24 24" fill="none"
               stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
               <circle cx="11" cy="11" r="7" />
               <line x1="16.5" y1="16.5" x2="21" y2="21" />
             </svg>
           </button>
-          <LangSwitcher locale={locale} active={styles.active} onSwitch={switchLocale} className={styles.lang} />
+          <LanguageSwitcher className={styles.lang} activeClassName={styles.active} />
         </div>
       </nav>
 
@@ -126,12 +122,12 @@ export default function Navbar() {
         className={`${styles.overlay} ${open ? styles.open : ''}`}
         role="dialog"
         aria-modal="true"
-        aria-label="Menu di navigazione"
+        aria-label={tx('a11y.navMenu')}
         aria-hidden={!open}
       >
         {/* Header */}
         <header className={styles.overlayHeader}>
-          <button className={styles.close} aria-label="Chiudi menu" onClick={closeAll}>
+          <button className={styles.close} aria-label={tx('a11y.closeMenu')} onClick={closeAll}>
             <svg width="20" height="20" viewBox="0 0 20 20" fill="none"
               stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" aria-hidden="true">
               <line x1="2" y1="2" x2="18" y2="18" />
@@ -139,11 +135,11 @@ export default function Navbar() {
             </svg>
           </button>
 
-          <Link href="/" className={styles.overlayLogo} onClick={closeAll} aria-label="Badiula – Home">
+          <Link href="/" className={styles.overlayLogo} onClick={closeAll} aria-label={tx('a11y.home')}>
             <Logo size={72} showText />
           </Link>
 
-          <LangSwitcher locale={locale} active={styles.active} onSwitch={switchLocale} className={styles.overlayLang} />
+          <LanguageSwitcher className={styles.overlayLang} activeClassName={styles.active} />
         </header>
 
         {/* Corpo 2 colonne */}
@@ -155,7 +151,7 @@ export default function Navbar() {
           ) : (
             <>
               {/* ── Colonna sinistra con pannelli scorrevoli ── */}
-              <nav className={styles.overlayLeft} aria-label="Menu principale">
+              <nav className={styles.overlayLeft} aria-label={tx('a11y.mainMenu')}>
                 <div className={`${styles.panels} ${isSubOpen ? styles.panelsShifted : ''}`}>
 
                   {/* Pannello 0 – menu principale */}
@@ -163,7 +159,7 @@ export default function Navbar() {
                     className={styles.panel}
                     aria-hidden={isSubOpen}
                     role="group"
-                    aria-label="Voci principali"
+                    aria-label={tx('a11y.mainItems')}
                   >
                     <ul className={styles.navList} role="list">
                       {primaryLinks.map((item) =>
@@ -204,7 +200,7 @@ export default function Navbar() {
                     <button
                       className={styles.backBtn}
                       onClick={() => setActiveKey(null)}
-                      aria-label="Torna al menu principale"
+                      aria-label={tx('a11y.backToMain')}
                     >
                       <ArrowLeft className={styles.backArrow} />
                       <span>{t('back')}</span>
@@ -229,12 +225,12 @@ export default function Navbar() {
               </nav>
 
               {/* ── Colonna destra – box promozionale ── */}
-              <aside className={styles.overlayRight} aria-label="Promozione">
+              <aside className={styles.overlayRight} aria-label={tx('a11y.promo')}>
                 <div className={styles.promoTop}>
                   <div className={styles.promoImgWrap}>
                     <Image
                       src="/images/luce-di-terra-promo.png"
-                      alt="Luce di Terra – olio e agrumi siciliani"
+                      alt={tx('a11y.promoAlt')}
                       fill
                       sizes="(max-width: 900px) 100vw, 48vw"
                       style={{ objectFit: 'cover', objectPosition: 'center top' }}
@@ -264,12 +260,12 @@ export default function Navbar() {
 
       {/* ── Search overlay ── */}
       {searchOpen && (
-        <div className={styles.searchOverlay} role="dialog" aria-modal="true" aria-label="Cerca"
+        <div className={styles.searchOverlay} role="dialog" aria-modal="true" aria-label={tx('a11y.search')}
           onClick={(e) => { if (e.target === e.currentTarget) setSearchOpen(false); }}
         >
           <button
             className={styles.searchClose}
-            aria-label="Chiudi ricerca"
+            aria-label={tx('a11y.closeSearch')}
             onClick={() => setSearchOpen(false)}
           >
             <svg width="20" height="20" viewBox="0 0 20 20" fill="none"
@@ -287,7 +283,7 @@ export default function Navbar() {
             <input
               className={styles.searchInput}
               type="search"
-              placeholder="Search for products or information"
+              placeholder={tx('search.placeholder')}
               autoFocus
             />
           </div>
@@ -298,23 +294,6 @@ export default function Navbar() {
 }
 
 /* ── Componenti interni riutilizzabili ── */
-
-function LangSwitcher({
-  locale, active, onSwitch, className,
-}: {
-  locale: string;
-  active: string;
-  onSwitch: (l: 'it' | 'en') => void;
-  className: string;
-}) {
-  return (
-    <div className={className} role="group" aria-label="Lingua">
-      <button className={locale === 'it' ? active : ''} onClick={() => onSwitch('it')} aria-pressed={locale === 'it'}>IT</button>
-      <span aria-hidden="true">|</span>
-      <button className={locale === 'en' ? active : ''} onClick={() => onSwitch('en')} aria-pressed={locale === 'en'}>EN</button>
-    </div>
-  );
-}
 
 function ArrowRight({ className }: { className?: string }) {
   return (

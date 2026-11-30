@@ -2,22 +2,15 @@ import { NextRequest, NextResponse } from 'next/server';
 import { Resend } from 'resend';
 import { clientIp, EMAIL_RE, field, isRateLimited } from '@/lib/formGuard';
 import { createToken } from '@/lib/newsletterToken';
+import it from '@/messages/it.json';
+import en from '@/messages/en.json';
 
 // Con "www": senza, il dominio risponde con un redirect che i programmi di
 // posta non seguono nella disiscrizione con un clic.
 const SITE_URL = 'https://www.agribadiula.it';
 const HOUR = 60 * 60 * 1000;
 
-const COPY = {
-  it: {
-    subject: 'Grazie per l’iscrizione alla newsletter Badiula',
-    text: 'Grazie per esserti iscritto alla newsletter Badiula.\n\nSe non hai richiesto tu l’iscrizione, o non vuoi più ricevere la newsletter, puoi disiscriverti da qui:',
-  },
-  en: {
-    subject: 'Thank you for subscribing to the Badiula newsletter',
-    text: 'Thank you for subscribing to the Badiula newsletter.\n\nIf you did not ask to subscribe, or no longer want to receive the newsletter, you can unsubscribe here:',
-  },
-};
+const COPY = { it: it.newsletterEmail, en: en.newsletterEmail };
 
 /** Salva l'iscritto nei contatti Resend e gli invia l'email di ringraziamento. */
 export async function POST(req: NextRequest) {

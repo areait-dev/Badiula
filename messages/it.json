@@ -101,7 +101,7 @@
     "also": "Scopri anche"
   },
   "footer": {
-    "quote": "Non produciamo semplicemente agrumi, coltiviamo un modo diverso di vivere la terra",
+    "quote": "Non produciamo\nsemplicemente agrumi,\ncoltiviamo un modo\ndiverso di vivere la terra",
     "company": "Azienda Agricola Badiula",
     "address": "Contrada Badiula, Carlentini (SR), Sicilia",
     "name": "Nome",
@@ -118,7 +118,13 @@
     "newsletterPrivacy": "Accetto che i miei dati vengano trattati secondo la <link>Privacy Policy</link>",
     "newsletterSubmit": "Iscriviti",
     "newsletterSuccess": "Grazie per l’iscrizione.",
-    "errorLimit": "Troppi tentativi. Riprova più tardi."
+    "errorLimit": "Troppi tentativi. Riprova più tardi.",
+    "formTitle": "Inviaci un messaggio",
+    "vat": "Partita IVA:",
+    "facebook": "Seguici su Facebook",
+    "linkedin": "Seguici su LinkedIn",
+    "instagram": "Seguici su Instagram",
+    "whatsapp": "Scrivici su WhatsApp"
   },
   "newsletterUnsubscribe": {
     "title": "Newsletter",
@@ -144,7 +150,36 @@
     "product": "Prodotto",
     "inHarvest": "In raccolta",
     "rest": "Riposo",
-    "months": ["Gen", "Feb", "Mar", "Apr", "Mag", "Giu", "Lug", "Ago", "Set", "Ott", "Nov", "Dic"]
+    "months": [
+      "Gen",
+      "Feb",
+      "Mar",
+      "Apr",
+      "Mag",
+      "Giu",
+      "Lug",
+      "Ago",
+      "Set",
+      "Ott",
+      "Nov",
+      "Dic"
+    ],
+    "short": {
+      "jan": "GEN",
+      "feb": "FEB",
+      "mar": "MAR",
+      "apr": "APR",
+      "may": "MAG",
+      "jun": "GIU",
+      "jul": "LUG",
+      "aug": "AGO",
+      "sep": "SET",
+      "oct": "OTT",
+      "nov": "NOV",
+      "dec": "DIC"
+    },
+    "title": "CALENDARIO DI RACCOLTA",
+    "legend": "Legenda calendario"
   },
   "notFound": {
     "title": "Pagina non trovata",
@@ -156,5 +191,763 @@
     "body": "Si è verificato un errore imprevisto. Riprova, oppure torna alla home.",
     "retry": "Riprova",
     "cta": "Torna alla home"
+  },
+  "bloodOranges": {
+    "faq": {
+      "q1": "Qual è la differenza tra Tarocco e Moro?",
+      "a1": "Le due varietà si distinguono per intensità del colore e profilo aromatico. La Tarocco ha polpa con pigmentazione variabile (rosso-rosa screziato) e sapore equilibrato. La Moro ha polpa di rosso profondo e sapore più intenso, leggermente acidulo. Entrambe sono prive o quasi di semi.",
+      "q2": "Quando maturano le arance rosse di Sicilia?",
+      "a2": "La maturazione naturale va da dicembre ad aprile, con la Moro che matura per prima (dicembre–marzo) e la Tarocco che chiude la stagione (gennaio–aprile). La pigmentazione rossa si sviluppa con le escursioni termiche notturne tipiche della Sicilia orientale.",
+      "q3": "Le arance rosse Badiula sono biologiche?",
+      "a3": "Sì, tutte le nostre arance rosse sono certificate biologiche secondo il regolamento europeo (UE) 2018/848, oltre che IGP. Aderiscono inoltre agli standard Bio Suisse e GlobalG.A.P.",
+      "q4": "Si possono acquistare le arance rosse online?",
+      "a4": "Sì, le nostre arance rosse sono disponibili nello shop in box stagionali e formati misti, con spedizione in Italia e Unione Europea durante la stagione di raccolta."
+    },
+    "title1": "ARANCE",
+    "title2": "ROSSE DI",
+    "title3": "SICILIA IGP",
+    "subtitle": "Tarocco e Moro, le due varietà siciliane più rappresentative",
+    "intro1": "Le nostre arance rosse di Sicilia sono certificate IGP (Indicazione Geografica Protetta) e prodotte secondo metodo biologico, coltivate nella zona di elezione delle rosse siciliane, tra Carlentini e Lentini in provincia di Siracusa. La pigmentazione rossa caratteristica deriva dall'alta concentrazione di antociani, sviluppata grazie alle marcate escursioni termiche tra giorno e notte tipiche del territorio.",
+    "intro2": "Coltiviamo le due varietà principali del Consorzio di Tutela: la Tarocco, dal sapore equilibrato e dalla polpa parzialmente pigmentata, e la Moro, la più intensa per colore e profumo.",
+    "tarocco": {
+      "slogan": "L'arancia rossa per eccellenza",
+      "text1": "La Tarocco è tra le arance rosse siciliane più diffuse e apprezzate: polpa rossa con pigmentazione variabile dal rosso intenso al rosa screziato, in funzione delle escursioni termiche stagionali.",
+      "text2": "È priva o quasi di semi, facile da pelare, dal sapore equilibrato tra dolcezza e acidità.",
+      "alt": "Arance Tarocco - polpa rossa"
+    },
+    "moro": {
+      "alt": "Arance Moro - polpa rosso intenso",
+      "slogan": "La più pigmentata delle arance rosse",
+      "text1": "La Moro è la varietà più intensa nel colore: polpa di un rosso profondo grazie all'elevata concentrazione di antociani, frutti di forma ovoidale con sfumature rosse anche sulla buccia.",
+      "text2": "Il sapore è ricco e leggermente acidulo, particolarmente apprezzato per il consumo fresco e la spremitura."
+    },
+    "igp": {
+      "title": "Cosa significa «Arancia Rossa di Sicilia IGP»",
+      "text1": "L'Indicazione Geografica Protetta tutela le arance rosse prodotte in una zona delimitata della Sicilia orientale che comprende le province di Catania, Siracusa ed Enna. Solo le varietà Tarocco, Moro e Sanguinello coltivate in questa area possono fregiarsi del marchio IGP, sotto il controllo del Consorzio di Tutela Arancia Rossa di Sicilia IGP, di cui Badiula è membro.",
+      "text2": "L'IGP garantisce origine territoriale, varietà ammesse e standard qualitativi: è una garanzia di autenticità tracciabile fino al singolo campo di coltivazione."
+    }
+  },
+  "banner": {
+    "imageAlt": "Agrumi siciliani Badiula",
+    "heading": "Agrumi siciliani\ndirettamente dal produttore",
+    "sub": "Box stagionali di agrumi biologici, olio extravergine Luce di Terra,\nmarmellate di agrumi. Spedizioni in Italia e in Unione Europea",
+    "subHome": "Box stagionali di agrumi biologici, olio extravergine Luce di Terra,\nmarmellate di agrumi. Spedizioni in Italia e in Unione Europea",
+    "subShared": "Box stagionali di agrumi biologici, olio extravergine Luce di Terra,\nmarmellate di agrumi. Spedizioni in Italia e in Unione Europea."
+  },
+  "blondOranges": {
+    "faq": {
+      "q1": "Qual è la differenza tra arance rosse e bionde?",
+      "a1": "Le arance bionde hanno polpa arancio chiaro e sapore più dolce e neutro, mentre le rosse sviluppano una pigmentazione che va dal rosa al rosso intenso grazie agli antociani, con sapore più acidulo. Le bionde sono apprezzate per il consumo fresco e la spremitura, le rosse per il loro profilo aromatico distintivo.",
+      "q2": "Quando sono in stagione le arance bionde siciliane?",
+      "a2": "La stagione complessiva va da novembre a giugno, grazie alla coltivazione di due varietà complementari: Newhall (precoce, nov–gen) e Lane Late (tardiva, mar–giu).",
+      "q3": "Le arance Newhall e Lane Late sono adatte alla spremuta?",
+      "a3": "Sì, entrambe sono ottime per la spremitura, con la Lane Late particolarmente ricca di succo. La polpa croccante le rende ideali anche per il consumo fresco a spicchi.",
+      "q4": "Si possono acquistare le arance bionde online?",
+      "a4": "Sì, le nostre arance bionde sono disponibili nello shop in box stagionali e formati misti, con spedizione in Italia e Unione Europea durante la stagione di raccolta."
+    },
+    "title1": "ARANCE",
+    "title2": "BIONDE",
+    "subtitle": "Newhall e Lane Late<br></br><br></br>due selezioni navel per una stagione lunga",
+    "intro1": "Le nostre arance bionde sono coltivate biologicamente nella stessa area vocata delle rosse, ma con due varietà del gruppo navel selezionate per coprire l'intero arco stagionale: la Newhall apre la stagione delle bionde a novembre, la Lane Late la chiude in primavera inoltrata.",
+    "intro2": "Entrambe sono prive di semi e dalla polpa croccante, ideali sia per il consumo fresco sia per la spremitura.",
+    "newhall": {
+      "slogan": "La navel precoce",
+      "text1": "La Newhall è una selezione navel precoce, prima arancia bionda della stagione siciliana. Polpa dolce, croccante e priva di semi, buccia di colore arancio acceso, sottile e profumata.",
+      "text2": "Facile da pelare grazie alla tipica caratteristica delle navel (un piccolo “ombelico” alla base del frutto).",
+      "alt": "Arance Newhall - navel siciliane"
+    },
+    "laneLate": {
+      "alt": "Arance Lane Late - navel tardive",
+      "slogan": "La navel tardiva",
+      "text1": "Selezione tardiva del gruppo navel, la Lane Late chiude la stagione delle arance bionde con frutti dalla polpa succosa, dolce e priva di semi. La maturazione lenta consente di prolungare l'offerta di arance fresche fino a giugno.",
+      "text2": "Apprezzata sui mercati internazionali per la lunga shelf life e l'aspetto regolare del frutto."
+    },
+    "navel": {
+      "title": "Cosa significa «Arancia Navel»",
+      "text1": "Le arance navel sono un gruppo di varietà caratterizzate da un piccolo frutto secondario alla base, simile a un ombelico (navel in inglese). Sono apprezzate per la facilità di pelatura, l'assenza di semi e la polpa croccante.",
+      "text2": "Newhall e Lane Late sono entrambe selezioni navel: la prima precoce, la seconda tardiva."
+    }
+  },
+  "lemon": {
+    "title1": "LIMONE",
+    "title2": "FEMMINELLO",
+    "title3": "SIRACUSANO",
+    "subtitle": "La varietà storica della Sicilia orientale, dalle aree di elezione del limone siciliano",
+    "intro1": "Il Femminello Siracusano è la varietà di limone più rappresentativa del territorio siracusano: una selezione storica, riconosciuta per l'intensità aromatica della buccia e per la generosa produzione di succo. La polpa è chiara, ricca e profumata; la scorza, di colore giallo brillante, è particolarmente apprezzata per la qualità degli oli essenziali, utilizzata in pasticceria, mixology e cosmesi naturale.",
+    "intro2": "Coltiviamo Femminello Siracusano in regime biologico tra Carlentini e Lentini, nella zona di elezione del limone siciliano. La fioritura rifiorente permette più raccolte durante l'anno, garantendo continuità produttiva e freschezza costante in ogni mese, dal Primofiore al Bianchetto fino ai Verdelli.",
+    "traitsLead": "Il Femminello Siracusano è caratterizzato da:",
+    "traits": {
+      "peel": "<b>Buccia gialla brillante</b> ricca di oli essenziali pregiati",
+      "flesh": "<b>Polpa chiara e abbondante</b>, con elevata resa in succo",
+      "flavour": "<b>Sapore intenso</b> e profilo aromatico complesso",
+      "flowering": "<b>Fioritura rifiorente</b>, con più raccolte annuali",
+      "uses": "<b>Versatilità d'uso</b>: consumo fresco, spremitura, scorza per pasticceria, oli essenziali"
+    },
+    "harvests": {
+      "title": "Tre raccolti,<br></br>una stagionalità prolungata",
+      "lead": "La fioritura rifiorente del Femminello permette tre raccolte distinte durante l'anno:",
+      "primofiore": "<b>Primofiore</b> <i>(ottobre – gennaio)</i>: il primo raccolto, frutti più piccoli e profumati",
+      "bianchetto": "<b>Bianchetto</b> <i>(gennaio – marzo)</i>: la raccolta principale, frutti maturi e succosi",
+      "verdelli": "<b>Verdelli</b> <i>(maggio – giugno)</i>: la raccolta tardiva, frutti dalla buccia ancora verdognola, molto apprezzati in cucina"
+    },
+    "usesLead": "I limoni Femminello sono ideali per:",
+    "uses": {
+      "juice": "<b>Spremitura</b>: alta resa di succo limpido e aromatico",
+      "pastry": "<b>Pasticceria e dolci</b>: scorza grattugiata per torte, biscotti, granite",
+      "mixology": "<b>Mixology</b>: cocktail e long drinks che richiedono note aromatiche complesse",
+      "cooking": "<b>Cucina mediterranea</b>: condimento di pesce, insalate, marinate",
+      "preserves": "<b>Conserve</b>: marmellate di limone, limoncello, limoni sotto sale"
+    }
+  },
+  "common": {
+    "features": "Caratteristiche",
+    "uses": "Usi consigliati",
+    "formats": "Formati disponibili",
+    "discoverMore": "Scopri di più",
+    "loading": "Caricamento"
+  },
+  "catalog": {
+    "limone-femminello": {
+      "name": "Limone Femminello Siracusano",
+      "description": "Varietà storica del territorio siracusano, ricca di oli essenziali e con produzione prolungata durante l'anno."
+    },
+    "arance-rosse-igp": {
+      "name": "Arance Rosse di Sicilia IGP",
+      "description": "Varietà Tarocco e Moro, certificate IGP, coltivate nella zona di elezione delle arance rosse siciliane. Raccolta da dicembre ad aprile."
+    },
+    "arance-bionde": {
+      "name": "Arance Bionde",
+      "description": "Varietà Newhall (Navel precoce) e Lane Late (Navel tardiva), per una continuità di offerta da novembre a giugno."
+    },
+    "bergamotto": {
+      "name": "Bergamotto Biologico Siciliano",
+      "description": "Coltivazione biologica di uno degli agrumi più aromatici del Mediterraneo, raccolto da novembre a febbraio."
+    },
+    "pompelmo": {
+      "name": "Pompelmo Biologico",
+      "description": "Pompelmo biologico siciliano, raccolto da gennaio ad aprile, apprezzato per il consumo fresco e nella ristorazione di qualità."
+    }
+  },
+  "bergamot": {
+    "faq": {
+      "q1": "Il bergamotto si coltiva in Sicilia?",
+      "a1": "Sì. Sebbene la Calabria sia la zona storica di produzione (con la DOP «Bergamotto di Reggio Calabria»), la Sicilia orientale offre condizioni climatiche e pedologiche adatte alla coltivazione di questo agrume. Badiula lo produce in regime biologico tra Carlentini e Lentini.",
+      "q2": "A cosa serve il bergamotto fresco?",
+      "a2": "Il bergamotto fresco è ricercato in alta gastronomia, pasticceria e mixology per il suo profilo aromatico unico. Si usano sia la scorza (per aromatizzazione e oli essenziali) sia il succo (per acidulare e profumare preparazioni).",
+      "q3": "Si può mangiare il bergamotto come frutto fresco?",
+      "a3": "La polpa del bergamotto è troppo acida e amara per il consumo come frutto da tavola tradizionale. Si utilizza in cucina, in pasticceria e per spremitura aromatizzante. Marmellate e canditi sono i modi più diffusi per consumarlo come prodotto trasformato.",
+      "q4": "Si possono acquistare i bergamotti online?",
+      "a4": "Sì, i nostri bergamotti sono disponibili nello shop in box stagionali e formati misti, con spedizione in Italia e Unione Europea durante la stagione di raccolta."
+    },
+    "title1": "BERGAMOTTO",
+    "title2": "BIOLOGICO",
+    "title3": "SICILIANO",
+    "subtitle": "L'agrume più aromatico del Mediterraneo, in versione siciliana",
+    "intro1": "Il bergamotto è uno degli agrumi più ricercati al mondo per la complessità aromatica della scorza, ricca di oli essenziali pregiati utilizzati in profumeria, alta gastronomia, mixology e cosmesi naturale. Storicamente associato alla costa ionica calabrese, in Sicilia trova una zona di coltivazione vocata grazie al clima mediterraneo e alle caratteristiche dei terreni della provincia di Siracusa.",
+    "intro2": "Coltiviamo bergamotto in regime biologico tra Carlentini e Lentini, valorizzando un agrume di nicchia destinato a chef, mixologist, laboratori cosmetici e consumatori finali alla ricerca di un prodotto raro e di alta qualità.",
+    "traitsLead": "Il bergamotto Badiula presenta:",
+    "traits": {
+      "shape": "<b>Forma sferica</b> o leggermente piriforme",
+      "peel": "<b>Buccia giallo intenso</b> con sfumature verdognole, ricchissima di oli essenziali",
+      "flesh": "<b>Polpa acidula</b> dal profumo inconfondibile",
+      "aroma": "<b>Aroma complesso</b> con note floreali, agrumate e amaricate",
+      "organic": "<b>Coltivazione biologica certificata</b>, senza trattamenti post-raccolta"
+    },
+    "imageAlt": "Bergamotto biologico siciliano",
+    "usesLead": "Il bergamotto fresco è apprezzato per:",
+    "uses": {
+      "dining": "<b>Alta gastronomia</b>: aromatizzazione di pesce crudo, carpacci, dessert",
+      "pastry": "<b>Pasticceria</b>: torte, creme, gelati, ganache al bergamotto",
+      "mixology": "<b>Mixology</b>: cocktail di alta gamma, twist aromatici, infusi",
+      "marmalade": "<b>Marmellate artigianali</b>: la nostra marmellata di bergamotto Luce di Terra è un esempio",
+      "oil": "<b>Aromatizzazione di olio EVO</b>: per condimenti gourmet",
+      "drinks": "<b>Bevande calde</b>: tè aromatizzato, tisane"
+    },
+    "niche": {
+      "title": "Bergamotto siciliano: una produzione di nicchia",
+      "text1": "Il bergamotto è storicamente associato alla Calabria, dove gode di DOP (Denominazione di Origine Protetta). La produzione siciliana è meno conosciuta ma altrettanto valida sul piano qualitativo, e in coltivazione biologica resta una nicchia ricercata da operatori del settore food professionale e canale gourmet.",
+      "text2": "Badiula ha scelto di valorizzare il bergamotto come parte integrante della propria gamma agrumicola biologica, contribuendo alla diversificazione varietale del territorio siracusano."
+    }
+  },
+  "grapefruit": {
+    "faq": {
+      "q1": "Quando è in stagione il pompelmo siciliano?",
+      "a1": "La nostra raccolta va da gennaio ad aprile.",
+      "q2": "Il pompelmo Badiula è rosa o giallo?",
+      "a2": "Il nostro pompelmo è rosa. Coltiviamo la varietà Star Ruby, caratterizzata dalla tipica polpa pigmentata, dal colore rosa intenso tendente al rosso. Il frutto si distingue per la sua succosità e per il caratteristico equilibrio tra freschezza, acidità e la naturale nota amaricante tipica del pompelmo.",
+      "q3": "Si può consumare la buccia del pompelmo?",
+      "a3": "La nostra coltivazione biologica non prevede trattamenti post-raccolta, quindi la buccia è utilizzabile per aromatizzazioni, canditi e preparazioni in cucina, come per tutti i nostri agrumi.",
+      "q4": "Si possono acquistare i pompelmi online?",
+      "a4": "Sì, i nostri pompelmi sono disponibili nello shop in box stagionali e formati misti, con spedizione in Italia e Unione Europea durante la stagione di raccolta."
+    },
+    "title1": "POMPELMO ROSA",
+    "subtitle": "Freschezza e carattere mediterraneo, dalla provincia di Siracusa",
+    "intro1": "Il nostro pompelmo rosa Star Ruby biologico nasce in un territorio particolarmente vocato a questa coltivazione: le condizioni climatiche della Sicilia orientale, unite alla fertilità dei terreni tra Carlentini e Lentini, permettono lo sviluppo di frutti di buon calibro, polpa rosa intensa e succosa, dal profilo aromatico equilibrato tra dolcezza e nota amaricante.",
+    "intro2": "Il pompelmo è un agrume sempre più richiesto sia nel canale retail specializzato sia nell'horeca, apprezzato per la versatilità d'uso (consumo fresco, spremitura, mixology, cucina internazionale) e per le sue caratteristiche nutrizionali.",
+    "traitsLead": "Il pompelmo rosa Star Ruby biologico presenta:",
+    "traits": {
+      "shape": "<b>Forma sferica regolare</b>, calibri medio-grandi",
+      "peel": "<b>Buccia giallo-rosata</b>, sottile per la varietà",
+      "flesh": "<b>Polpa rosa intenso, tendente al rosso</b>, tipica della varietà Star Ruby",
+      "flavour": "<b>Sapore equilibrato</b> tra dolce e amaricante"
+    },
+    "imageAlt": "Pompelmo biologico siciliano",
+    "usesLead": "Il pompelmo rosa Star Ruby biologico è apprezzato per:",
+    "uses": {
+      "fresh": "<b>Consumo fresco</b>: a spicchi o a metà, classico per la prima colazione",
+      "juice": "<b>Spremitura</b>: succhi di pompelmo freschi, anche misti con arancia",
+      "mixology": "<b>Mixology</b>: cocktail come Greyhound, Paloma, Sea Breeze",
+      "cooking": "<b>Cucina internazionale</b>: insalate con pesce, marinate, ceviche",
+      "pastry": "<b>Pasticceria</b>: dessert agrumati, gelatine, sorbetti"
+    }
+  },
+  "oliveOil": {
+    "faq": {
+      "q1": "Da dove vengono le olive per l'olio Luce di Terra?",
+      "a1": "Le olive provengono interamente dai nostri uliveti di Carlentini e Lentini, in provincia di Siracusa. Filiera corta, dalla pianta alla bottiglia, gestita internamente in azienda.",
+      "q2": "L'olio Badiula è biologico?",
+      "a2": "Sì, certificato biologico secondo il regolamento (UE) 2018/848. Nessun trattamento chimico di sintesi in campo.",
+      "q3": "Cosa significa estratto a freddo?",
+      "a3": "L'estrazione a freddo garantisce che la temperatura durante la molitura non superi i 27 °C, preservando integralmente gli aromi, i polifenoli e le qualità nutrizionali dell'olio.",
+      "q4": "Come si conserva al meglio?",
+      "a4": "In luogo fresco, asciutto e al riparo dalla luce diretta. Le proprietà organolettiche si esprimono al meglio entro 12-18 mesi dalla data di imbottigliamento indicata in etichetta.",
+      "q5": "Si può acquistare online?",
+      "a5": "Sì, disponibile nello shop online in più formati con spedizione in Italia e Unione Europea. Durante la stagione di raccolta è possibile acquistare anche in edizione limitata."
+    },
+    "title1": "OLIO EVO",
+    "title2": "LUCE DI",
+    "title3": "TERRA",
+    "subtitle": "Olio extravergine di oliva biologico, dai nostri uliveti della Sicilia orientale",
+    "intro1": "Il nostro olio extravergine di oliva biologico nasce tra gli agrumeti e gli uliveti di Badiula, in provincia di Siracusa. Olive coltivate biologicamente, raccolte al giusto grado di maturazione e lavorate per preservarne profumi, freschezza e identità territoriale.",
+    "intro2": "L'olio Luce di Terra racconta la stessa terra che produce i nostri agrumi: un profilo organolettico equilibrato, una filiera corta interamente gestita in azienda, dall'oliveto alla bottiglia.",
+    "features": {
+      "name": "CARATTERISTICHE DELL'OLIO",
+      "slogan": "Fruttato, erbaceo, identità siciliana in ogni goccia",
+      "alt": "Olio extravergine di oliva biologico Badiula Luce di Terra",
+      "cultivar": "Cultivar",
+      "cultivarValue": "Blend di varietà siciliane autoctone",
+      "category": "Categoria",
+      "categoryValue": "Olio extravergine di oliva biologico",
+      "area": "Zona di produzione",
+      "areaValue": "Carlentini e Lentini, provincia di Siracusa",
+      "harvest": "Raccolta",
+      "harvestValue": "Ottobre – Novembre, brucatura manuale e meccanica",
+      "extraction": "Estrazione",
+      "extractionValue": "A freddo entro 24 ore dalla raccolta",
+      "profile": "Profilo organolettico",
+      "profileValue": "Note erbacee, fruttato verde, amaro e piccante equilibrati"
+    },
+    "uses": {
+      "name": "USI CONSIGLIATI",
+      "slogan": "Crudo per esaltare ogni preparazione",
+      "alt": "Usi consigliati olio extravergine Luce di Terra",
+      "lead": "L'olio extravergine di oliva biologico Luce di Terra è ideale per:",
+      "raw": "<b>A crudo</b>: condimento di insalate, bruschette, verdure cotte",
+      "fish": "<b>Pesce e carpacci</b>: per esaltare la freschezza della materia prima",
+      "pasta": "<b>Pasta e zuppe</b>: filo d'olio finale per arricchire i piatti",
+      "baking": "<b>Pasticceria salata e dolce</b>: dove la qualità dell'olio fa la differenza",
+      "tasting": "<b>Degustazione</b>: assaggio a cucchiaio per apprezzare il profilo aromatico"
+    }
+  },
+  "luceBanner": {
+    "heading": "Acquista la linea\nLuce di Terra",
+    "sub": "Olio EVO e marmellate di agrumi sono disponibili nello shop online,\ncon spedizione in Italia e Unione Europea. Anche in formato box regalo"
+  },
+  "marmalade": {
+    "faq": {
+      "q1": "Cosa distingue una marmellata da una confettura?",
+      "a1": "Secondo la normativa europea (Direttiva 2001/113/CE), il termine 'marmellata' è riservato esclusivamente ai prodotti a base di agrumi. Per tutti gli altri frutti la denominazione corretta è 'confettura'. Le nostre marmellate Luce di Terra rispettano questa definizione: sono realizzate unicamente con agrumi biologici coltivati nei nostri terreni.",
+      "q2": "Quali agrumi utilizzate per le marmellate?",
+      "a2": "Utilizziamo gli agrumi delle nostre coltivazioni biologiche: Arance Rosse IGP (Tarocco e Moro), Arance Bionde, Limone Femminello Siracusano, Bergamotto e Pompelmo. Ogni varietà dà vita a una marmellata con un profilo aromatico distinto, fedele alla stagionalità del frutto.",
+      "q3": "Sono presenti additivi o conservanti?",
+      "a3": "No. Gli unici ingredienti sono frutta biologica, zucchero di canna e succo di limone. Nessun additivo, nessun conservante, nessun colorante. La lunga conservazione è garantita dalla cottura tradizionale e dalla pastorizzazione del vasetto.",
+      "q4": "Come si conservano le marmellate?",
+      "a4": "In luogo fresco e asciutto, al riparo dalla luce diretta. Una volta aperto il vasetto, conservare in frigorifero e consumare entro 2-3 settimane. La data di scadenza è indicata sul fondo del vasetto.",
+      "q5": "Le marmellate sono acquistabili online?",
+      "a5": "Sì, disponibili nello shop online in formati singoli e in box misti con abbinamenti stagionali. Spedizione in Italia e Unione Europea, con packaging pensato per proteggere i vasetti durante il trasporto."
+    },
+    "title1": "MARMELLATE",
+    "title2": "DI AGRUMI",
+    "title3": "LUCE DI TERRA",
+    "subtitle": "Agrumi biologici trasformati artigianalmente, espressione autentica della stagionalità siciliana",
+    "intro1": "Le nostre marmellate di agrumi sono parte della collezione Luce di Terra: trasformano la freschezza delle produzioni biologiche Badiula in sapori intensi e naturali, espressione della stagionalità e della tradizione mediterranea.",
+    "intro2": "Sono prodotte con frutta coltivata nei nostri terreni di Carlentini e Lentini, raccolta al giusto grado di maturazione e lavorata artigianalmente. Gli unici ingredienti sono frutta biologica, zucchero di canna e succo di limone: nient'altro.",
+    "range": {
+      "name": "LE NOSTRE MARMELLATE",
+      "slogan": "Ogni agrume, una marmellata diversa",
+      "alt": "Marmellate di agrumi biologici Luce di Terra Badiula",
+      "bloodOrange": "Arancia Rossa IGP",
+      "bloodOrangeText": "Tarocco e Moro: colore intenso, sapore dolce con note vinose",
+      "blondOrange": "Arancia Bionda",
+      "blondOrangeText": "Newhall e Lane Late: agrumata, fresca, dal sapore delicato",
+      "lemon": "Limone Femminello",
+      "lemonText": "Acidità vivace e profumo intenso, ideale per abbinamenti salati",
+      "bergamot": "Bergamotto Bio",
+      "bergamotText": "Aromatico e raffinato, rarissimo fuori dalla Calabria e dalla Sicilia",
+      "grapefruit": "Pompelmo Bio",
+      "grapefruitText": "Note amare e fresche, perfetto con formaggi stagionati",
+      "formats": "220 g · 350 g · box misto stagionale"
+    },
+    "craft": {
+      "name": "PRODUZIONE ARTIGIANALE",
+      "slogan": "Cottura lenta, rispetto della materia prima",
+      "alt": "Lavorazione artigianale delle marmellate Badiula",
+      "text1": "La lavorazione avviene nel rispetto dei ritmi tradizionali: cottura lenta a bassa temperatura per preservare i profumi naturali del frutto, senza accelerare i tempi con addensanti artificiali.",
+      "text2": "Ogni lotto è prodotto in piccole quantità, legato alla disponibilità stagionale della frutta. Questo significa che ogni vasetto è diverso dall'altro: il colore, la consistenza e il profilo aromatico cambiano con la stagione e con la varietà dell'agrume utilizzato."
+    },
+    "editorial": {
+      "title": "Marmellata, non confettura",
+      "text1": "Non è una questione di marketing: secondo la normativa europea (Direttiva 2001/113/CE), il termine “marmellata” è riservato esclusivamente ai prodotti realizzati con agrumi. Per tutti gli altri frutti la denominazione corretta è “confettura”.",
+      "text2": "Le nostre marmellate Luce di Terra rispettano questa definizione nella lettera e nello spirito: sono fatte con agrumi biologici coltivati da noi, in Sicilia orientale, seguendo la stessa filosofia che guida tutte le produzioni Badiula. La terra viene prima del prodotto - e si sente."
+    }
+  },
+  "certifications": {
+    "faq": {
+      "q1": "Cosa garantisce la certificazione biologica UE?",
+      "a1": "Garantisce che la produzione avvenga senza uso di pesticidi e fertilizzanti chimici di sintesi, OGM, e secondo pratiche agricole rispettose della biodiversità e del suolo, controllate da enti terzi accreditati.",
+      "q2": "Cosa si richiede IGP per le arance rosse di Sicilia?",
+      "a2": "L'Indicazione Geografica Protetta tutela le arance rosse Tarocco, Moro e Sanguinello prodotte in un'area delimitata della Sicilia orientale. Garantisce origine territoriale, varietà ammesse e standard qualitativi.",
+      "q3": "Cosa significa l'add-on GRASP di GlobalG.A.P.?",
+      "a3": "GRASP (GlobalG.A.P. Risk Assessment on Social Practice) è un modulo aggiuntivo che valuta le pratiche sociali dell'azienda agricola: condizioni di lavoro, diritti dei lavoratori, salute e sicurezza in campo. È sempre su richiesta del buyer internazionali nei capitolati di acquisto.",
+      "q4": "Le certificazioni Badiula sono verificate da enti terzi?",
+      "a4": "Sì, tutte le certificazioni vengono rilasciate e periodicamente verificate da enti di certificazione indipendenti accreditati a livello internazionale."
+    },
+    "qualityHtml": "<p><strong class=\"__0__\">GlobalG.A.P. (Good Agricultural Practice)</strong></p><p>Standard internazionale per le buone pratiche agricole, riconosciuto dai principali player del retail e dell'export agroalimentare.</p><p>Badiula aderisce con due add-on aggiuntivi:</p><ul><li><strong>SPRING</strong> - Sustainable Programme for Irrigation and Groundwater use: modulo dedicato alla gestione responsabile dell'acqua e delle falde acquifere</li><li><strong>GRASP</strong> - GlobalG.A.P. Risk Assessment on Social Practice: modulo dedicato alla responsabilità sociale, condizioni di lavoro e diritti dei lavoratori agricoli</li></ul><p style=\"margin-top:1.5em\"><strong class=\"__1__\">ISO 22000</strong></p><p>Certificazione internazionale per i sistemi di gestione della sicurezza alimentare, applicata a tutto il processo produttivo dal campo al confezionamento.</p>",
+    "awardsHtml": "<p>Dal 2009 Badiula è Azienda Didattica accreditata secondo la normativa regionale siciliana, accogliendo classi, gruppi e visitatori per persone educative dedicati all'agricoltura biologica, alla sostenibilità ambientale e alla cultura agrumicola del territorio.</p>",
+    "title": "CERTIFICAZIONI",
+    "subtitle": "Qualità certificata, filiera trasparente",
+    "intro": "Le nostre coltivazioni e la nostra filiera sono coperte da un sistema completo di certificazioni internazionali che garantiscono biologicità, sicurezza alimentare, sostenibilità delle pratiche agricole e responsabilità sociale. Ogni certificazione è il risultato di audit periodici condotti da enti terzi indipendenti.",
+    "organicTitle": "Biologiche",
+    "euOrganic": {
+      "title": "Biologico UE",
+      "text": "Tutte le nostre coltivazioni sono certificate biologiche secondo il regolamento europeo (UE) 2018/848, che disciplina la produzione biologica in tutti gli Stati membri.",
+      "alt": "Biologico UE - Regolamento (UE) 2018/848"
+    },
+    "bioSuisse": {
+      "text": "Standard biologico svizzero, tra i più rigorosi al mondo, che impone requisiti aggiuntivi rispetto al regolamento UE in termini di biodiversità, gestione del suolo, benessere animale e sostenibilità complessiva."
+    },
+    "bannerAlt": "Agrumi Badiula selezionati secondo gli standard di qualità e sicurezza alimentare",
+    "qualityTitle": "QUALITÀ E SICUREZZA ALIMENTARE",
+    "originTitle": "Tutela di origine",
+    "igp": {
+      "title": "Arancia Rossa di Sicilia IGP",
+      "text": "Badiula è membro del Consorzio di Tutela Arancia Rossa di Sicilia IGP, riconoscimento europeo che protegge le varietà Tarocco, Moro e Sanguinello coltivate nell'area di elezione delle arance rosse siciliane (province di Catania, Siracusa ed Enna).",
+      "alt": "Consorzio di Tutela Arancia Rossa di Sicilia IGP"
+    },
+    "district": {
+      "title": "Distretto Agrumi di Sicilia",
+      "text": "Membro attivo del Distretto Produttivo Agrumi di Sicilia, che riunisce le aziende agrumicole siciliane di qualità e promuove progetti di ricerca, innovazione e valorizzazione del comparto.",
+      "alt": "Distretto Produttivo Agrumi di Sicilia"
+    },
+    "awardsTitle": "Riconoscimenti aggiuntivi",
+    "farmTitle": "Azienda Didattica accreditata",
+    "farmAlt": "Bovino nell'Azienda Didattica accreditata Badiula"
+  },
+  "supplyChain": {
+    "faq": {
+      "q1": "Cosa significa 'filiera tracciata blockchain'?",
+      "a1": "Significa che ogni passaggio della produzione - dalla raccolta del lotto in campo al confezionamento - viene registrato in modo immutabile su una blockchain. Il cliente finale o il buyer possono verificare in qualsiasi momento l'origine e il percorso del prodotto.",
+      "q2": "Badiula confeziona gli agrumi internamente?",
+      "a2": "Sì, tutte le operazioni di selezione, calibratura, confezionamento e stoccaggio avvengono nel nostro centro di lavorazione di Carlentini, a pochi minuti dagli agrumeti.",
+      "q3": "Sono disponibili formati packaging personalizzati per buyer?",
+      "a3": "Sì, possiamo gestire packaging personalizzato e private label per partner commerciali. Per dettagli contatta l'area B2B.",
+      "q4": "Si può acquistare l'olio online?",
+      "a4": "Sì, il nostro olio è acquistabile online in formati misti, con spedizione in Italia e Unione Europea durante la stagione di raccolta."
+    },
+    "section1Html": "<p>Il nuovo centro di lavorazione Badiula, di circa 2000 metri quadrati, è situato all'interno della nostra azienda agricola di Carlentini, a poche centinaia di metri dagli agrumeti. La vicinanza tra campo e magazzino permette una lavorazione immediata, preservando freschezza e caratteristiche organolettiche degli agrumi.</p><p>Il centro è dedicato a quattro attività principali:</p><ul><li><strong>Selezione:</strong> controllo qualità manuale e ottico dei frutti raccolti</li><li><strong>Calibratura:</strong> classificazione per dimensione e formato commerciale</li><li><strong>Confezionamento:</strong> imballaggio in formati standard o personalizzati su richiesta del cliente</li><li><strong>Stoccaggio:</strong> conservazione in condizioni controllate, nel rispetto delle normative vigenti</li></ul>",
+    "section2Html": "<p>La nostra filiera è certificata tramite tecnologia blockchain: ogni fase del processo produttivo è documentata in modo immutabile e verificabile, dalla raccolta del singolo lotto in campo fino al pack finale.</p><p>Per il buyer e il consumatore finale significa avere prove digitali dell'origine del prodotto, della varietà coltivata, della data di raccolta e del percorso di lavorazione. La blockchain di filiera è uno standard che si sta affermando nell'agroalimentare di qualità come strumento di garanzia per export, retail specializzato e canali premium.</p>",
+    "section3Html": "<p>Il centro di lavorazione è progettato per accogliere e gestire volumi significativi di prodotto, assicurando efficienza operativa, continuità nella fornitura e controllo diretto su ogni passaggio della filiera.</p><p>Questo è particolarmente rilevante per i nostri partner B2B (retail specializzato, GDO, horeca, importatori), che possono contare su un calendario di disponibilità annua coerente con le finestre stagionali delle varietà coltivate.</p>",
+    "title1": "FILIERA E",
+    "title2": "LAVORAZIONE",
+    "subtitle": "Una filiera corta, gestita internamente, certificata blockchain",
+    "intro": "Gestiamo internamente ogni fase del processo produttivo Badiula, dalla raccolta in campo alla spedizione al cliente finale. Questa scelta ci permette di garantire la piena tracciabilità del prodotto lungo tutto il percorso, certificata attraverso tecnologia blockchain, e di mantenere standard qualitativi controllati in ogni passaggio.",
+    "section1Title": "Il centro di lavorazione di Carlentini",
+    "section1Alt": "Centro di lavorazione Badiula a Carlentini",
+    "central1": "Dall'albero al",
+    "section2Title": "Tracciabilità blockchain",
+    "section2Alt": "Raccolta manuale degli agrumi Badiula, tracciata dal campo al confezionamento",
+    "section3Title": "Continuità di fornitura e capacità operativa",
+    "section3Alt": "Centro di lavorazione Badiula visto di fronte",
+    "central2": "confezionamento"
+  },
+  "innovation": {
+    "faq": {
+      "q1": "Cosa significa 'agricoltura 4.0'?",
+      "a1": "È un approccio che integra tecnologie digitali (sensori, IoT, intelligenza artificiale, blockchain) nei processi agricoli tradizionali per renderli più efficienti, sostenibili e tracciabili.",
+      "q2": "Come usa Badiula i dati raccolti in campo?",
+      "a2": "I dati di umidità del suolo, temperatura, fabbisogno idrico vengono analizzati per ottimizzare l'irrigazione, prevedere stress climatici e ridurre gli interventi non necessari sul campo. È agricoltura di precisione applicata.",
+      "q3": "Cos'è il 'Progetto Acqua' dell'Università di Catania?",
+      "a3": "È un progetto di ricerca dedicato alla gestione consapevole dell'acqua in agricoltura, con applicazione di droni, WebGIS e sistemi di monitoraggio. Badiula è una delle aziende partecipanti."
+    },
+    "section1Html": "<p>I nostri agrumeti sono dotati di un sistema integrato di:</p><ul><li><strong>Sensori IoT</strong> per il monitoraggio di umidità del suolo, temperatura e radiazione solare</li><li><strong>Stazioni meteo aziendali</strong> che rilevano in continuo dati climatici locali</li><li><strong>Piattaforme digitali di raccolta dati</strong> che incrociano informazioni ambientali e agronomiche</li><li><strong>Sistemi predittivi</strong> per anticipare stress idrico, eventi climatici e necessità di intervento agronomico</li></ul><p>Questi strumenti ci permettono di prendere <strong>decisioni basate sui dati</strong>, riducendo l'uso di acqua, energia e interventi inutili sul campo.</p>",
+    "terms": {
+      "sensors": "Sensori IoT",
+      "stations": "Stazioni meteo aziendali",
+      "platforms": "Piattaforme digitali di raccolta dati",
+      "predictive": "Sistemi predittivi",
+      "decisions": "decisioni basate sui dati",
+      "decisionsAlt": "decisioni basate su dati"
+    },
+    "partners": {
+      "university": "Università degli Studi di Catania",
+      "district": "Distretto Produttivo Agrumi di Sicilia"
+    },
+    "section2Html": "<p>La tecnologia blockchain applicata alla filiera garantisce tracciabilità completa e trasparenza lungo tutto il percorso produttivo, dalla coltivazione al confezionamento. Per il cliente finale e il buyer significa avere prove digitali immutabili dell'origine e del percorso del prodotto.</p><p>L'agricoltura 4.0, per noi, non è opposta alla tradizione: è il modo per proteggere e prolungare un sapere agricolo costruito in quattro generazioni. I sensori in campo permettono ai nostri agronomi di lavorare meglio, non di lavorare meno. La blockchain garantisce trasparenza al consumatore finale di un prodotto che resta artigianale nelle scelte agronomiche e nella raccolta.</p>",
+    "section3Html": "<p>L'innovazione agricola Badiula non avviene in isolamento: collaboriamo attivamente con il mondo della ricerca attraverso partnership consolidate.</p><p><strong>Università degli Studi di Catania</strong></p><p>Collaborazione di ricerca su progetti dedicati alla gestione climatica e idrica delle coltivazioni agrumicole siciliane. Tra i progetti più recenti: Progetto Clima e Progetto Acqua, che hanno portato all'introduzione di droni, WebGIS e sistemi predittivi nell'azienda.</p><p><strong>Distretto Produttivo Agrumi di Sicilia</strong></p><p>Membro attivo del Distretto, partecipiamo a iniziative di ricerca e sviluppo per il comparto agrumicolo regionale.</p>",
+    "title": "INNOVAZIONE 4.0",
+    "subtitle": "Sensori, blockchain, agricoltura di precisione:\ntecnologia al servizio della terra",
+    "intro": "L'agricoltura di precisione è uno dei pilastri del modello produttivo Badiula. Non concepiamo la tecnologia come sostituzione del lavoro agricolo tradizionale, ma come strumento per renderlo più efficiente, più rispettoso delle risorse e più tracciabile. Per noi la tecnologia non sostituisce la terra: la accompagna.",
+    "section1Title": "Monitoraggio in campo",
+    "section1Alt": "Monitoraggio in campo degli agrumeti Badiula",
+    "section2Title": "Blockchain di filiera",
+    "section2Alt": "Tracciabilità blockchain del prodotto Badiula, dal frutto al confezionamento",
+    "section3Title": "Ricerca e collaborazioni",
+    "section3Alt": "Ricerca agronomica e raccolta manuale nelle coltivazioni Badiula"
+  },
+  "sustainability": {
+    "faq": {
+      "q1": "Cosa significa 'magazzino a emissioni zero'?",
+      "a1": "Significa che le attività di lavorazione e movimentazione interne non producono emissioni dirette di CO₂, grazie all'utilizzo di energia rinnovabile autoprodotta (fotovoltaico + accumulo) e di mezzi di trasporto elettrici per le operazioni aziendali.",
+      "q2": "Quanto produce l'impianto fotovoltaico Badiula?",
+      "a2": "L'impianto ha una potenza nominale di 200 kW, supportato da un sistema di accumulo da 400 kW che permette di utilizzare l'energia accumulata nelle fasi di picco produttivo.",
+      "q3": "Come gestite l'acqua per l'irrigazione?",
+      "a3": "Utilizziamo due laghetti aziendali per la raccolta delle acque, irrigazione a goccia su tutti i 120 ettari, e sensori di umidità del suolo che regolano l'irrigazione in funzione del reale fabbisogno delle piante."
+    },
+    "section1Html": "<p>Il nostro centro di lavorazione di Carlentini è progettato per operare a emissioni zero. Tutte le attività di movimentazione interna vengono tramite mezzi elettrici, così come il trasporto aziendale tra campi e magazzino, effettuato con camion elettrici.</p><p><strong>Impianto fotovoltaico e sistema di accumulo</strong></p><p>Il sistema energetico è alimentato da:</p><ul><li>Impianto fotovoltaico da 200 kW installato sulle coperture del centro di lavorazione</li><li>Sistema di accumulo da 400 kW che permette di immagazzinare l'energia prodotta durante il giorno e utilizzarla nelle fasi di picco operativo</li></ul><p>Questa configurazione rende il nostro centro energeticamente autosufficiente e a basso impatto ambientale, riducendo drasticamente la dipendenza da fonti energetiche fossili.</p>",
+    "section2Html": "<p>La gestione dell'acqua è uno dei temi più critici dell'agricoltura mediterranea, ancora più rilevante alla luce dei cambiamenti climatici in corso. Badiula adotta tre soluzioni integrate:</p><ul><li>Due laghetti aziendali per la raccolta e l'accumulo delle acque</li><li>Irrigazione a goccia su tutti i 120 ettari coltivati per ottimizzare il consumo idrico</li><li>Sistemi intelligenti di monitoraggio climatico con sensori in campo e stazioni meteo</li></ul><p>Le soluzioni di gestione idrica sono state sviluppate anche grazie alla collaborazione con il Distretto Produttivo Agrumi di Sicilia e con l'Università degli Studi di Catania.</p><p><strong class=\"__0__\">Filiera a basso impatto</strong></p><p>Tutta la filiera Badiula è progettata per minimizzare l'impatto ambientale: filiera corta (dalla raccolta alla lavorazione pochi chilometri), packaging ottimizzato, trasporto su gomma elettrico per i tratti interni.</p>",
+    "title": "SOSTENIBILITÀ",
+    "subtitle": "Energie rinnovabili, gestione idrica intelligente, emissioni zero",
+    "intro1": "La sostenibilità ambientale è parte integrante del modello produttivo Badiula. Operiamo secondo principi di agricoltura responsabile che integrano energie rinnovabili, gestione efficiente delle risorse idriche e riduzione costante dell'impatto ambientale lungo tutta la filiera.",
+    "intro2": "Non è un programma di 'compensazione' delle emissioni: è una scelta strutturale che parte dalla progettazione del centro di lavorazione e arriva alla gestione quotidiana delle coltivazioni.",
+    "section1Title": "Magazzino a emissioni zero",
+    "section1Alt": "Centro di lavorazione Badiula visto di fronte, con impianto fotovoltaico sul tetto",
+    "terms": {
+      "solarTitle": "Impianto fotovoltaico e sistema di accumulo",
+      "solar": "Impianto fotovoltaico da 200 kW",
+      "storage": "Sistema di accumulo da 400 kW",
+      "lowImpact": "Filiera a basso impatto",
+      "ponds": "Due laghetti aziendali",
+      "drip": "Irrigazione a goccia",
+      "monitoring": "Sistemi intelligenti di monitoraggio climatico",
+      "selfSufficient": "energeticamente autosufficiente"
+    },
+    "section2Title": "Gestione delle risorse idriche",
+    "section2Alt": "Irrigazione a goccia e gestione idrica negli agrumeti Badiula"
+  },
+  "company": {
+    "quote": "LA TERRA\nCI INSEGNA\nTEMPO",
+    "visionLabel": "Vision",
+    "visionBody": "Sviluppare un modello agricolo capace di valorizzare il territorio siciliano attraverso produzioni biologiche di alta qualità, innovazione tecnologica e sostenibilità ambientale. Crediamo in un'agricoltura che sappia evolversi senza perdere il proprio legame con la terra, valorizzando biodiversità, cultura agricola e identità mediterranea.",
+    "missionLabel": "Mission",
+    "missionBody": "Produrre agrumi biologici siciliani garantendo qualità, tracciabilità e sostenibilità lungo tutta la filiera. Attraverso energie rinnovabili, agricoltura di precisione e monitoraggio climatico, lavoriamo ogni giorno per ridurre l'impatto ambientale della produzione e migliorare l'efficienza delle coltivazioni.",
+    "label": "Azienda",
+    "title": "Quattro generazioni,\nuna terra",
+    "philosophyAlt": "Veduta aerea Badiula - agrumeto",
+    "quoteLabel": "Citazione",
+    "cultureAlt": "Panorama degli agrumeti Badiula al tramonto",
+    "manifestoLabel": "Manifesto",
+    "droneAlt": "Veduta aerea dei terreni Badiula, Carlentini",
+    "territoryAlt": "Tra il mare e l'Etna - Badiula",
+    "mapTitle": "Posizione Badiula - C.da Badiula San Leonardo, Carlentini (SR)",
+    "heroBody": "Badiula è un'azienda agricola biologica situata a Carlentini, in provincia di Siracusa.\n\nSi estende su oltre 120 ettari nel cuore della Sicilia orientale, in una delle aree più vocate alla coltivazione agrumicola del Mediterraneo.\n\nIl percorso imprenditoriale della famiglia Di Giorgio prende forma negli anni '70, inizialmente dedicato alla coltivazione agrumicola tradizionale.",
+    "philosophyBody": "Nel tempo l'azienda è cresciuta ed evoluta, sviluppando una visione produttiva capace di integrare esperienza agricola, sostenibilità ambientale e innovazione tecnologica.\n\nOggi Badiula è una moderna azienda agricola biologica orientata alla qualità, alla tracciabilità e alla gestione responsabile delle risorse naturali, attraverso una filiera che unisce agricoltura di precisione, energie rinnovabili e monitoraggio avanzato delle coltivazioni.",
+    "cultureTitle": "Esistono luoghi in cui\nl'agricoltura non è\nsoltanto produzione,\nma cultura, memoria e\nidentità.",
+    "cultureBody": "Badiula nasce da una terra antica, nel cuore della Sicilia orientale, dove la luce attraversa gli agrumeti e ogni raccolto racconta il legame profondo tra uomo e natura.\n\nDa oltre quattro generazioni coltiviamo questa terra con rispetto, custodendo un sapere agricolo fatto di gesti lenti, osservazione ed equilibrio. Crediamo in una produzione che sappia evolversi senza perdere autenticità. Per questo la tecnologia, per noi, non sostituisce la terra: la accompagna.",
+    "manifesto": "Non inseguiamo l'eccesso. Cerchiamo l'equilibrio.\nNon produciamo semplicemente agrumi.\nColtiviamo un modo diverso di vivere la terra.",
+    "territoryTitle": "Tra il mare e l'Etna",
+    "territoryBody": "Le nostre aziende agricole si estendono tra Carlentini e Lentini, in provincia di Siracusa, in un'area vocata da secoli alla coltivazione agrumicola. Qui il clima mediterraneo, la fertilità dei terreni e l'influenza dell'Etna creano le condizioni ideali per produrre agrumi di alta qualità."
+  },
+  "groves": {
+    "title": "COLTIVAZIONI",
+    "subtitle": "Cinque produzioni biologiche, una stagionalità naturale",
+    "gridTitle": "LE NOSTRE PRODUZIONI",
+    "intro1": "Le nostre coltivazioni si sviluppano su oltre 120 ettari tra Carlentini e Lentini, in provincia di Siracusa, in un territorio unico per la produzione agrumicola siciliana. Il clima mediterraneo, la fertilità dei terreni e l'influenza dell'Etna creano le condizioni ideali per produrre agrumi biologici di alta qualità.",
+    "intro2": "Coltiviamo cinque produzioni principali: arance rosse di Sicilia IGP, arance bionde, limoni, bergamotto e pompelmo. Ogni raccolta segue la naturale stagionalità del prodotto per preservarne freschezza, aroma e caratteristiche organolettiche."
+  },
+  "lucePage": {
+    "title": "LUCE DI TERRA",
+    "subtitle": "La firma Badiula dedicata all'olio e ai sapori della terra",
+    "linesTitle": "LE DUE LINEE",
+    "oilTitle": "Olio Extravergine di Oliva",
+    "oilText": "Estratto a freddo entro 24 ore dalla raccolta, dai nostri uliveti di Carlentini. Fruttato, erbaceo, identità siciliana in ogni goccia.",
+    "marmaladeTitle": "Marmellate di Agrumi",
+    "marmaladeText": "Solo frutta biologica, zucchero e cura artigianale. La stagionalità dei nostri agrumi trasformata in sapori intensi e naturali.",
+    "chainTitle": "Una filiera che parte dal campo",
+    "oilCategory": "Biologico · Sicilia orientale",
+    "oilPrice": "Da €12,00",
+    "marmaladeCategory": "Naturale · Agrumi IGP",
+    "marmaladePrice": "Da €6,50",
+    "chain1": "Tutto ciò che entra in Luce di Terra nasce nei nostri terreni di Carlentini e Lentini.",
+    "chain2": "Olive di varietà siciliane coltivate accanto agli agrumeti, agrumi biologici raccolti al giusto punto di maturazione e trasformati in marmellate.",
+    "chain3": "È il vantaggio di una filiera corta e integrata: dalla raccolta alla bottiglia o al vasetto, il prodotto percorre pochi chilometri e pochi giorni, preservando integrità e freschezza.",
+    "bannerAlt": "Luce di Terra - olio e marmellate Badiula",
+    "bannerTitle": "Acquista la linea Luce di Terra",
+    "bannerText": "Olio EVO e marmellate di agrumi sono disponibili nello shop online, con spedizione in Italia e Unione Europea. Anche in formato box regalo.",
+    "intro1": "Accanto agli agrumi biologici nasce Luce di Terra, la collezione Badiula dedicata all'olio extravergine di oliva biologico e alle marmellate di agrumi siciliane. Una linea pensata per portare nel quotidiano i sapori autentici del nostro territorio, attraverso lavorazioni attente e materia prima coltivata direttamente nei nostri terreni della Sicilia orientale.",
+    "intro2": "La filosofia è semplice: valorizzare la materia prima attraverso gesti lenti, rispetto della terra e processi produttivi rispettosi dell'origine. Luce di Terra rappresenta l'incontro tra tradizione agricola, sostenibilità e ricerca della qualità."
+  },
+  "privacy": {
+    "title": "Privacy Policy",
+    "controllerTitle": "1. Titolare del trattamento",
+    "controller": "Il Titolare del trattamento è <b>Agriturismi Badiula Soc. Cons. A.r.l</b>, P.IVA <b>01796500898</b>, con sede legale in C.da Badiula San Leonardo, 96013 Carlentini (SR). Puoi contattarci tramite il modulo presente in fondo al sito.",
+    "dataTitle": "2. Dati trattati e finalità",
+    "dataLogs": "Dati di navigazione e log tecnici, gestiti dal fornitore hosting Vercel, per la sicurezza del sito.",
+    "dataContact": "Dati forniti tramite il modulo di contatto (nome, e-mail, telefono, messaggio), per rispondere alla richiesta.",
+    "dataNewsletter": "Indirizzo e-mail fornito per l'iscrizione alla newsletter, trattato sulla base del consenso. Puoi revocare il consenso in qualsiasi momento con il link di disiscrizione presente nelle e-mail.",
+    "dataAnalytics": "Dati di navigazione tramite Google Analytics, attivo solo previo consenso: vedi Cookie Policy.",
+    "recipientsTitle": "3. Destinatari e trasferimenti",
+    "recipients": "I dati possono essere trattati da Vercel Inc. (hosting), WordPress (gestione contenuti), Resend (invio delle e-mail del modulo di contatto e della newsletter, gestione degli iscritti) e Google LLC (Analytics, Search Console), anche fuori dallo Spazio Economico Europeo, sulla base delle Clausole Contrattuali Standard adottate dai rispettivi fornitori.",
+    "retentionTitle": "4. Conservazione",
+    "retention": "I dati sono conservati per il tempo necessario alle finalità indicate e nel rispetto degli obblighi di legge.",
+    "rightsTitle": "5. Diritti dell'interessato",
+    "rights": "Puoi esercitare in qualsiasi momento i diritti di accesso, rettifica, cancellazione, limitazione, opposizione, portabilità e revoca del consenso previsti dal GDPR, tramite il modulo di contatto del sito. Puoi inoltre proporre reclamo al Garante per la protezione dei dati personali: <link>www.garanteprivacy.it</link>.",
+    "updatedDate": "27/11/2026"
+  },
+  "cookiePolicy": {
+    "title": "Cookie Policy",
+    "whatTitle": "1. Cosa sono i cookie",
+    "what": "I cookie sono piccoli file che il sito può memorizzare o leggere sul dispositivo dell'utente, per riconoscerlo o ricordarne le preferenze durante la navigazione.",
+    "categoriesTitle": "2. Categorie utilizzate su questo sito",
+    "technical": "Tecnici / strettamente necessari: funzionamento base del sito, sempre attivi.",
+    "preferences": "Preferenze: memorizza la scelta di consenso cookie stessa.",
+    "analytics": "Analytics: Google Analytics, attivato solo dopo consenso esplicito.",
+    "noMarketing": "Il sito non utilizza cookie di marketing/profilazione né contenuti di terze parti (mappe, video, social embed, chat).",
+    "consentTitle": "3. Gestione del consenso",
+    "consent": "Al primo accesso sono attivi solo gli strumenti tecnici. Google Analytics non viene caricato finché l'utente non sceglie «Accetta» nel banner. La chiusura del banner tramite la × equivale a un rifiuto. La scelta viene salvata e non viene richiesta nuovamente per circa 6 mesi. Puoi modificarla in qualsiasi momento tramite il link «Gestisci preferenze cookie» nel footer del sito.",
+    "browserTitle": "4. Gestione tramite browser",
+    "browser": "Puoi inoltre gestire o cancellare i cookie tramite le impostazioni del tuo browser. La disattivazione dei cookie tecnici può compromettere alcune funzionalità del sito. Vedi anche la <link>Privacy Policy</link>.",
+    "updatedDate": "29/07/2026"
+  },
+  "a11y": {
+    "mainNav": "Navigazione principale",
+    "closeMenu": "Chiudi menu",
+    "openMenu": "Apri menu",
+    "home": "Badiula – Home",
+    "search": "Cerca",
+    "navMenu": "Menu di navigazione",
+    "mainMenu": "Menu principale",
+    "mainItems": "Voci principali",
+    "backToMain": "Torna al menu principale",
+    "promo": "Promozione",
+    "promoAlt": "Luce di Terra – olio e agrumi siciliani",
+    "closeSearch": "Chiudi ricerca",
+    "processingCentre": "Centro di lavorazione Badiula, vista aerea",
+    "sicily": "Sicilia",
+    "luceAlt": "Luce di Terra - olio EVO e marmellate Badiula",
+    "backToTop": "Torna in cima",
+    "language": "Lingua"
+  },
+  "search": {
+    "placeholder": "Search for products or information"
+  },
+  "megaMenu": {
+    "discover": "SCOPRI LA LINEA",
+    "oil": "OLIO EXTRA DI OLIVA",
+    "marmalade": "MARMELLATA DI AGRUMI",
+    "promoLabel": "Promozione Luce di Terra"
+  },
+  "pnrr": {
+    "euAlt": "Finanziato dall'Unione europea NextGenerationEU",
+    "ministryAlt": "Ministero dell'Agricoltura della Sovranità Alimentare e delle Foreste",
+    "description": "Contratti per la logistica nei settori agroalimentare, pesca e acquacoltura, silvicoltura, floricoltura e vivaismo<br></br>D.M. 13 giugno 2022",
+    "project": "PROGETTO FINANZIATO CON FONDI PNRR- MISSIONE 2 – COMPONENTE 1 – INVESTIMENTO 2.1<br></br>Sviluppo logistica per i settori agroalimentare, pesca e acquacoltura, silvicoltura, floricoltura e vivaismo",
+    "applicant": "SOGGETTO PROPONENTE: Agriturismi Badiula SCARL<br></br>CUP: C15H24004140008<br></br>COR: 2238573"
+  },
+  "construction": {
+    "title": "SITO IN COSTRUZIONE"
+  },
+  "cookieBanner": {
+    "label": "Preferenze cookie",
+    "close": "Chiudi",
+    "text": "Questo sito utilizza cookie tecnici necessari. Con il tuo consenso può utilizzare anche cookie analytics (Google Analytics) per capire come viene usato il sito. Puoi accettare o rifiutare; la chiusura mantiene attivi solo gli strumenti necessari. <link>Cookie Policy</link>",
+    "reject": "Rifiuta",
+    "accept": "Accetta",
+    "manage": "Gestisci preferenze cookie"
+  },
+  "shopHero": {
+    "title": "IL GUSTO AUTENTICO\nDELLA SICILIA",
+    "subtitle": "Direttamente dal produttore",
+    "intro": "Lo shop online Badiula nasce dalla volontà di creare un rapporto diretto tra azienda agricola e consumatore finale.",
+    "luceText": "La collezione firmata Badiula dedicata all’olio extra vergine di oliva e alle produzioni che custodiscono l’essenza più autentica della nostra terra.",
+    "available": "prodotti disponibili"
+  },
+  "shopCatalog": {
+    "products": {
+      "arance-rosse-igp": {
+        "name": "Arance Rosse IGP",
+        "subtitle": "Il frutto simbolo della nostra terra, baciato dal sole e dal vulcano",
+        "description": "Polpa rosso intenso, ricca di antociani. Dolce e leggermente acidula, simbolo della Sicilia orientale."
+      },
+      "arance-bionde": {
+        "name": "Arance Bionde",
+        "subtitle": "La dolcezza luminosa delle nostre arance da spremuta",
+        "description": "Succose e profumate, perfette da spremere. Un classico della nostra raccolta invernale."
+      },
+      "limone-femminello": {
+        "name": "Limone Femminello Siracusano",
+        "subtitle": "L'oro profumato della costa ionica",
+        "description": "Aroma intenso e buccia ricca di oli essenziali. Eccellenza IGP del territorio siracusano."
+      },
+      "bergamotto": {
+        "name": "Bergamotto Bio",
+        "subtitle": "Un agrume raro dal profumo inconfondibile",
+        "description": "Profumo agrumato e fresco, raro e prezioso. Ideale per uso alimentare e cosmetico."
+      },
+      "pompelmo": {
+        "name": "Pompelmo Bio",
+        "subtitle": "Freschezza dissetante dal cuore della Sicilia",
+        "description": "Equilibrio tra dolce e amaro, succoso e dissetante. Coltivato senza pesticidi."
+      },
+      "marmellata-arance-rosse": {
+        "name": "Marmellata Arance Rosse",
+        "subtitle": "Confettura biologica preparata con le nostre arance rosse IGP",
+        "description": "Preparata con frutta biologica coltivata nei nostri campi, senza conservanti."
+      },
+      "olio-evo": {
+        "name": "Olio EVO Luce di Terra",
+        "subtitle": "Olio extravergine di oliva biologico, estratto a freddo",
+        "description": "Fruttato, erbaceo, identità siciliana in ogni goccia. Filiera corta, dalla pianta alla bottiglia."
+      },
+      "pesto-carciofi-siciliano": {
+        "name": "Pesto ai Carciofi Siciliano",
+        "subtitle": "Il gusto intenso dei carciofi della nostra terra",
+        "description": "Carciofi siciliani lavorati artigianalmente, senza conservanti. Perfetto su crostini o pasta."
+      },
+      "pesto-pomodori-secchi": {
+        "name": "Pesto di Pomodori Secchi",
+        "subtitle": "Sapore mediterraneo concentrato al sole",
+        "description": "Pomodori essiccati e lavorati secondo tradizione, per un condimento ricco e saporito."
+      },
+      "confettura-peperoncini": {
+        "name": "Confettura di Peperoncini",
+        "subtitle": "Un tocco piccante per la tua tavola",
+        "description": "Confettura extra dal carattere deciso, ideale per formaggi stagionati e carni."
+      },
+      "confettura-fichi-dindia": {
+        "name": "Confettura di Fichi d'India",
+        "subtitle": "La dolcezza esotica del fico d'India siciliano",
+        "description": "Preparata con fichi d'India raccolti a piena maturazione, dolce e naturale."
+      },
+      "marmellata-limoni-verdelli": {
+        "name": "Marmellata di Limoni Verdelli",
+        "subtitle": "L'agrume raro dal sapore intenso",
+        "description": "Limoni Verdelli siciliani trasformati in marmellata artigianale, aromatica e vivace."
+      }
+    },
+    "badges": {
+      "IGP": "IGP",
+      "Bio": "Bio",
+      "Stagionale": "Stagionale",
+      "Artigianale": "Artigianale",
+      "Luce di Terra": "Luce di Terra"
+    },
+    "formats": {
+      "Box 5 kg": "Box 5 kg",
+      "Box 10 kg": "Box 10 kg",
+      "Box 15 kg": "Box 15 kg",
+      "Box 3 kg": "Box 3 kg",
+      "Vasetto 230 g": "Vasetto 230 g",
+      "Cofanetto 3 vasetti": "Cofanetto 3 vasetti",
+      "Bottiglia 250 ml": "Bottiglia 250 ml",
+      "Bottiglia 500 ml": "Bottiglia 500 ml",
+      "Bottiglia 750 ml": "Bottiglia 750 ml",
+      "Vasetto 190 g": "Vasetto 190 g"
+    }
+  },
+  "legal": {
+    "updated": "Ultimo aggiornamento: {date}"
+  },
+  "newsletterEmail": {
+    "subject": "Grazie per l’iscrizione alla newsletter Badiula",
+    "text": "Grazie per esserti iscritto alla newsletter Badiula.\n\nSe non hai richiesto tu l’iscrizione, o non vuoi più ricevere la newsletter, puoi disiscriverti da qui:"
+  },
+  "meta": {
+    "default": {
+      "title": "Badiula - Agrumi Biologici di Sicilia",
+      "description": "Azienda agricola biologica Badiula: quattro generazioni dedicate alla coltivazione di agrumi siciliani tra Carlentini e Siracusa.",
+      "ogDescription": "Quattro generazioni, una terra.",
+      "keywords": [
+        "agrumi biologici",
+        "arance rosse",
+        "Sicilia",
+        "Badiula",
+        "IGP"
+      ]
+    },
+    "home": {
+      "title": "Badiula - Agrumi Biologici di Sicilia",
+      "description": "Azienda agricola biologica Badiula: quattro generazioni dedicate alla coltivazione di agrumi siciliani tra Carlentini e Siracusa."
+    },
+    "azienda": {
+      "title": "Azienda - Badiula",
+      "description": "Badiula è un'azienda agricola biologica situata a Carlentini, in provincia di Siracusa."
+    },
+    "certificazioni": {
+      "title": "Certificazioni - Badiula",
+      "description": "Qualità certificata, filiera trasparente."
+    },
+    "coltivazioni": {
+      "title": "Coltivazioni - Badiula",
+      "description": "Cinque produzioni biologiche: arance rosse IGP, arance bionde, limone, bergamotto e pompelmo coltivati tra Carlentini e Lentini."
+    },
+    "luceDiTerra": {
+      "title": "Luce di Terra - Badiula",
+      "description": "La linea Badiula dedicata all'olio extravergine di oliva biologico e alle marmellate di agrumi siciliani."
+    },
+    "sostenibilita": {
+      "title": "Sostenibilità - Badiula",
+      "description": "Energie rinnovabili, gestione idrica intelligente, emissioni zero."
+    },
+    "innovazione": {
+      "title": "Innovazione 4.0 - Badiula",
+      "description": "Sensori, blockchain, agricoltura di precisione: tecnologia al servizio della terra."
+    },
+    "filiera": {
+      "title": "Filiera e Lavorazione - Badiula",
+      "description": "Una filiera corta, gestita internamente, certificata blockchain."
+    },
+    "shop": {
+      "title": "Shop - Badiula",
+      "description": "Acquista online agrumi biologici siciliani, olio extravergine Luce di Terra e marmellate di agrumi. Spedizioni in Italia e UE."
+    },
+    "privacy": {
+      "title": "Privacy Policy - Badiula",
+      "description": "Informativa sul trattamento dei dati personali del sito Badiula."
+    },
+    "cookie": {
+      "title": "Cookie Policy - Badiula",
+      "description": "Informativa sull'uso di cookie e strumenti similari sul sito Badiula."
+    },
+    "newsletter": {
+      "title": "Newsletter - Badiula"
+    },
+    "bloodOranges": {
+      "title": "Badiula - Agrumi Biologici di Sicilia",
+      "description": "Azienda agricola biologica Badiula: quattro generazioni dedicate alla coltivazione di agrumi siciliani tra Carlentini e Siracusa."
+    },
+    "blondOranges": {
+      "title": "Badiula - Agrumi Biologici di Sicilia",
+      "description": "Azienda agricola biologica Badiula: quattro generazioni dedicate alla coltivazione di agrumi siciliani tra Carlentini e Siracusa."
+    },
+    "lemon": {
+      "title": "Badiula - Agrumi Biologici di Sicilia",
+      "description": "Azienda agricola biologica Badiula: quattro generazioni dedicate alla coltivazione di agrumi siciliani tra Carlentini e Siracusa."
+    },
+    "bergamot": {
+      "title": "Badiula - Agrumi Biologici di Sicilia",
+      "description": "Azienda agricola biologica Badiula: quattro generazioni dedicate alla coltivazione di agrumi siciliani tra Carlentini e Siracusa."
+    },
+    "grapefruit": {
+      "title": "Badiula - Agrumi Biologici di Sicilia",
+      "description": "Azienda agricola biologica Badiula: quattro generazioni dedicate alla coltivazione di agrumi siciliani tra Carlentini e Siracusa."
+    },
+    "oliveOil": {
+      "title": "Badiula - Agrumi Biologici di Sicilia",
+      "description": "Azienda agricola biologica Badiula: quattro generazioni dedicate alla coltivazione di agrumi siciliani tra Carlentini e Siracusa."
+    },
+    "marmalade": {
+      "title": "Badiula - Agrumi Biologici di Sicilia",
+      "description": "Azienda agricola biologica Badiula: quattro generazioni dedicate alla coltivazione di agrumi siciliani tra Carlentini e Siracusa."
+    }
   }
 }

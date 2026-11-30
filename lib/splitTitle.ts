@@ -1,4 +1,4 @@
-const CONNECTORS = /^(di|del|della|dei|degli|delle|e|a|in|da|su|per|tra|fra)$/i;
+const CONNECTORS = /^(di|del|della|dei|degli|delle|e|a|in|da|su|per|tra|fra|of|and|the|from|&)$/i;
 
 /**
  * Titolo sempre su due righe: punto di taglio che bilancia la lunghezza delle righe,
