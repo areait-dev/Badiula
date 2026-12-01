@@ -239,7 +239,7 @@
       "q1": "What is the difference between blood and blond oranges?",
       "a1": "Blond oranges have light orange flesh and a sweeter, milder flavour, while blood oranges develop anthocyanin pigments ranging from pink to deep red and taste more tart. Blond oranges are favoured for eating fresh and juicing, blood oranges for their distinctive aroma.",
       "q2": "When are Sicilian blond oranges in season?",
-      "a2": "The season runs from November to June, thanks to two complementary varieties: Newhall (early, Nov–Jan) and Lane Late (late, Mar–Jun).",
+      "a2": "The season runs from December to June, thanks to two complementary varieties: Newhall (early, Dec–Jan) and Lane Late (late, Mar–Jun).",
       "q3": "Are Newhall and Lane Late oranges good for juicing?",
       "a3": "Yes, both are excellent for juicing, and Lane Late is especially juicy. Their crisp flesh also makes them ideal to eat fresh, segment by segment.",
       "q4": "Can I buy blond oranges online?",
@@ -248,7 +248,7 @@
     "title1": "BLOND",
     "title2": "ORANGES",
     "subtitle": "Newhall and Lane Late<br></br><br></br>two navel selections for a long season",
-    "intro1": "Our blond oranges are organically grown in the same prime area as our blood oranges, using two navel varieties chosen to cover the whole season: Newhall opens it in November and Lane Late closes it in late spring.",
+    "intro1": "Our blond oranges are organically grown in the same prime area as our blood oranges, using two navel varieties chosen to cover the whole season: Newhall opens it in December and Lane Late closes it in late spring.",
     "intro2": "Both are seedless with crisp flesh, ideal for eating fresh or juicing.",
     "newhall": {
       "slogan": "The early navel",
@@ -309,7 +309,7 @@
   "catalog": {
     "limone-femminello": {
       "name": "Femminello Siracusano Lemon",
-      "description": "The historic variety of the Syracuse area, rich in essential oils, with an extended production period during the year."
+      "description": "The historic variety of the Syracuse area, rich in essential oils, with production all year round."
     },
     "arance-rosse-igp": {
       "name": "Sicilian Blood Oranges PGI",
@@ -317,11 +317,11 @@
     },
     "arance-bionde": {
       "name": "Blond Oranges",
-      "description": "Newhall (early navel) and Lane Late (late navel), for a steady supply from November to June."
+      "description": "Newhall (early navel) and Lane Late (late navel), for a steady supply from December to June."
     },
     "bergamotto": {
       "name": "Organic Sicilian Bergamot",
-      "description": "Organically grown, one of the Mediterranean’s most aromatic citrus fruits, harvested November to February."
+      "description": "Organically grown, one of the Mediterranean’s most aromatic citrus fruits, harvested November to March."
     },
     "pompelmo": {
       "name": "Organic Grapefruit",

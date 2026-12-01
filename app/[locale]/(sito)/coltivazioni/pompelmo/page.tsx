@@ -9,7 +9,8 @@ import { useTranslations } from 'next-intl';
 import { setRequestLocale } from 'next-intl/server';
 import { rich } from '@/lib/rich';
 import { pageMetadata } from '@/lib/seo';
-const HARVEST = [1, 2, 3, 4];
+import { harvestMonths } from '@/lib/data';
+const HARVEST = harvestMonths('pompelmo');
 
 export async function generateMetadata({ params }: { params: { locale: string } }): Promise<Metadata> {
   return pageMetadata({ locale: params.locale, path: '/coltivazioni/pompelmo', key: 'grapefruit' });

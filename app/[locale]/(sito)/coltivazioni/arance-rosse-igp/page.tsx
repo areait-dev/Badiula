@@ -8,7 +8,8 @@ import styles from './page.module.css';
 import { useTranslations } from 'next-intl';
 import { setRequestLocale } from 'next-intl/server';
 import { pageMetadata } from '@/lib/seo';
-const HARVEST = [1, 2, 3, 4, 12];
+import { harvestMonths } from '@/lib/data';
+const HARVEST = harvestMonths('arance-rosse-igp');
 
 export async function generateMetadata({ params }: { params: { locale: string } }): Promise<Metadata> {
   return pageMetadata({ locale: params.locale, path: '/coltivazioni/arance-rosse-igp', key: 'bloodOranges' });

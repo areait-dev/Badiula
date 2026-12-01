@@ -239,7 +239,7 @@
       "q1": "Qual è la differenza tra arance rosse e bionde?",
       "a1": "Le arance bionde hanno polpa arancio chiaro e sapore più dolce e neutro, mentre le rosse sviluppano una pigmentazione che va dal rosa al rosso intenso grazie agli antociani, con sapore più acidulo. Le bionde sono apprezzate per il consumo fresco e la spremitura, le rosse per il loro profilo aromatico distintivo.",
       "q2": "Quando sono in stagione le arance bionde siciliane?",
-      "a2": "La stagione complessiva va da novembre a giugno, grazie alla coltivazione di due varietà complementari: Newhall (precoce, nov–gen) e Lane Late (tardiva, mar–giu).",
+      "a2": "La stagione complessiva va da dicembre a giugno, grazie alla coltivazione di due varietà complementari: Newhall (precoce, dic–gen) e Lane Late (tardiva, mar–giu).",
       "q3": "Le arance Newhall e Lane Late sono adatte alla spremuta?",
       "a3": "Sì, entrambe sono ottime per la spremitura, con la Lane Late particolarmente ricca di succo. La polpa croccante le rende ideali anche per il consumo fresco a spicchi.",
       "q4": "Si possono acquistare le arance bionde online?",
@@ -248,7 +248,7 @@
     "title1": "ARANCE",
     "title2": "BIONDE",
     "subtitle": "Newhall e Lane Late<br></br><br></br>due selezioni navel per una stagione lunga",
-    "intro1": "Le nostre arance bionde sono coltivate biologicamente nella stessa area vocata delle rosse, ma con due varietà del gruppo navel selezionate per coprire l'intero arco stagionale: la Newhall apre la stagione delle bionde a novembre, la Lane Late la chiude in primavera inoltrata.",
+    "intro1": "Le nostre arance bionde sono coltivate biologicamente nella stessa area vocata delle rosse, ma con due varietà del gruppo navel selezionate per coprire l'intero arco stagionale: la Newhall apre la stagione delle bionde a dicembre, la Lane Late la chiude in primavera inoltrata.",
     "intro2": "Entrambe sono prive di semi e dalla polpa croccante, ideali sia per il consumo fresco sia per la spremitura.",
     "newhall": {
       "slogan": "La navel precoce",
@@ -309,7 +309,7 @@
   "catalog": {
     "limone-femminello": {
       "name": "Limone Femminello Siracusano",
-      "description": "Varietà storica del territorio siracusano, ricca di oli essenziali e con produzione prolungata durante l'anno."
+      "description": "Varietà storica del territorio siracusano, ricca di oli essenziali e con produzione tutto l'anno."
     },
     "arance-rosse-igp": {
       "name": "Arance Rosse di Sicilia IGP",
@@ -317,11 +317,11 @@
     },
     "arance-bionde": {
       "name": "Arance Bionde",
-      "description": "Varietà Newhall (Navel precoce) e Lane Late (Navel tardiva), per una continuità di offerta da novembre a giugno."
+      "description": "Varietà Newhall (Navel precoce) e Lane Late (Navel tardiva), per una continuità di offerta da dicembre a giugno."
     },
     "bergamotto": {
       "name": "Bergamotto Biologico Siciliano",
-      "description": "Coltivazione biologica di uno degli agrumi più aromatici del Mediterraneo, raccolto da novembre a febbraio."
+      "description": "Coltivazione biologica di uno degli agrumi più aromatici del Mediterraneo, raccolto da novembre a marzo."
     },
     "pompelmo": {
       "name": "Pompelmo Biologico",

@@ -78,10 +78,10 @@ export const PRODUCTS: Product[] = [
     name: 'Arance Bionde',
     image: 'https://images.unsplash.com/photo-1580052614034-c55d20bfee3b?w=800&q=80&fit=crop',
     description:
-      'Varietà Newhall (Navel precoce) e Lane Late (Navel tardiva), per una continuità di offerta da novembre a giugno.',
+      'Varietà Newhall (Navel precoce) e Lane Late (Navel tardiva), per una continuità di offerta da dicembre a giugno.',
     subtitle: 'La dolcezza luminosa delle nostre arance da spremuta',
     body: 'Le Arance Bionde Badiula sono varietà a polpa chiara, succose e ricche di vitamina C. Perfette per spremute fresche, sono il frutto quotidiano della tradizione siciliana.',
-    harvest: [11, 12, 1, 2, 3, 4, 5],
+    harvest: [12, 1, 2, 3, 4, 5, 6],
     sections: [
       {
         heading: 'Succo e freschezza',
@@ -89,7 +89,7 @@ export const PRODUCTS: Product[] = [
       },
       {
         heading: 'Una lunga stagione',
-        body: 'Grazie alle diverse varietà coltivate, le arance bionde accompagnano una stagione lunga, da novembre a maggio.',
+        body: 'Grazie alle diverse varietà coltivate, le arance bionde accompagnano una stagione lunga, da dicembre a giugno.',
         imageLeft: true,
       },
     ],
@@ -109,14 +109,14 @@ export const PRODUCTS: Product[] = [
     name: 'Limone Femminello Siracusano',
     image: '/images/limoni.jpg',
     description:
-      'Varietà storica del territorio siracusano, ricca di oli essenziali e con produzione prolungata durante l\'anno.',
+      'Varietà storica del territorio siracusano, ricca di oli essenziali e con produzione tutto l\'anno.',
     subtitle: 'L’oro profumato della costa ionica',
     body: 'Il Limone Femminello Siracusano IGP è celebre per l’intensità del suo aroma e la ricchezza di oli essenziali nella buccia. Una varietà rifiorente che dona frutti più volte l’anno.',
     harvest: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12],
     sections: [
       {
         heading: 'Rifiorente tutto l’anno',
-        body: 'Il Femminello produce diverse fioriture, regalando limoni freschi in quasi ogni stagione, con caratteristiche aromatiche differenti.',
+        body: 'Il Femminello produce diverse fioriture, regalando limoni freschi in ogni stagione, con caratteristiche aromatiche differenti.',
       },
       {
         heading: 'Buccia preziosa',
@@ -140,10 +140,10 @@ export const PRODUCTS: Product[] = [
     name: 'Bergamotto Biologico Siciliano',
     image: 'https://images.unsplash.com/photo-1609639643505-3c158a56de42?w=800&q=80&fit=crop',
     description:
-      'Coltivazione biologica di uno degli agrumi più aromatici del Mediterraneo, raccolto da novembre a febbraio.',
+      'Coltivazione biologica di uno degli agrumi più aromatici del Mediterraneo, raccolto da novembre a marzo.',
     subtitle: 'Un agrume raro dal profumo inconfondibile',
     body: 'Il Bergamotto biologico è un agrume prezioso, apprezzato per il suo profumo unico e i suoi oli essenziali. Trova impiego in cucina, in profumeria e nella preparazione di infusi.',
-    harvest: [11, 12, 1, 2],
+    harvest: [11, 12, 1, 2, 3],
     sections: [
       {
         heading: 'Aroma e profumo',
@@ -170,7 +170,7 @@ export const PRODUCTS: Product[] = [
       'Pompelmo biologico siciliano, raccolto da gennaio ad aprile, apprezzato per il consumo fresco e nella ristorazione di qualità.',
     subtitle: 'Freschezza dissetante dal cuore della Sicilia',
     body: 'Il nostro Pompelmo biologico unisce note dolci e amare in un frutto succoso e ricco di proprietà. Perfetto a colazione, in spremuta o nelle insalate.',
-    harvest: [12, 1, 2, 3, 4, 5],
+    harvest: [1, 2, 3, 4],
     sections: [
       {
         heading: 'Dolce e amaro',
@@ -185,7 +185,7 @@ export const PRODUCTS: Product[] = [
     faqs: [
       {
         q: 'Quando è in stagione?',
-        a: 'Il pompelmo si raccoglie da dicembre a maggio.',
+        a: 'Il pompelmo si raccoglie da gennaio ad aprile.',
       },
     ],
   },
@@ -193,6 +193,11 @@ export const PRODUCTS: Product[] = [
 
 export function getProduct(slug: string): Product | undefined {
   return PRODUCTS.find((p) => p.slug === slug);
+}
+
+/** Mesi di raccolta (1-12): unica fonte per tutti i calendari */
+export function harvestMonths(slug: string): number[] {
+  return getProduct(slug)?.harvest ?? [];
 }
 
 export interface CompanySection {
