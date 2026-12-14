@@ -37,6 +37,16 @@ export default async function Footer() {
               <span key={i}>{line}{i < indirizzo.split('\n').length - 1 && <br />}</span>
             ))}
           </p>
+          <ul className={`body-2 ${styles.contacts}`}>
+            {[opts.telefono, opts.whatsapp].filter(Boolean).map((numero) => (
+              <li key={numero}>
+                <a href={`tel:${numero.replace(/\s/g, '')}`}>{numero}</a>
+              </li>
+            ))}
+            {opts.email && (
+              <li><a href={`mailto:${opts.email}`}>{opts.email}</a></li>
+            )}
+          </ul>
           <div className={styles.social}>
             <a href={facebook} aria-label={t('footer.facebook')} target="_blank" rel="noopener noreferrer">
               <svg aria-hidden="true" focusable="false" width={32} height={32}><use href="/social-icons.svg#icon-facebook" /></svg>
